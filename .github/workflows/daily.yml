@@ -2,9 +2,9 @@ name: daily-issue-batch
 
 on:
   schedule:
-    # Weekdays 16:30 and 18:30 KST (07:30 / 09:30 UTC). Holidays exit without writing.
+    # Weekdays 16:30 and 20:30 KST (07:30 / 11:30 UTC). Holidays exit without writing.
     - cron: '30 7 * * 1-5'
-    - cron: '30 9 * * 1-5'
+    - cron: '30 11 * * 1-5'
   workflow_dispatch:
     inputs:
       date:

@@ -112,7 +112,7 @@ AI를 쓰지 않고, 그날 모은 숫자를 정해진 문장 틀에 넣어 만�
 
 ## 자동 실행 (GitHub Actions)
 
-`.github/workflows/daily.yml`이 평일 16:30·18:30 (KST)에 실행하고 결과를 커밋합니다.
+`.github/workflows/daily.yml`이 평일 16:30·20:30 (KST)에 실행하고 결과를 커밋합니다.
 저장소 Settings → Secrets에 위 API 키를 등록하면 됩니다.
 
 ## 아직 없는 것
