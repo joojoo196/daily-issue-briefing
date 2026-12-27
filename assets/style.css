@@ -83,14 +83,11 @@ select.btn { padding-right: 12px; }
 .kv div { display: flex; justify-content: space-between; gap: 12px; }
 .kv b { font-weight: 700; }
 
-/* summary + themes */
+/* summary */
 .summary { background: var(--ink); color: #fff; border-radius: 16px; padding: 24px 28px; }
 .summary-label { font-size: 13px; color: #c8c8c2; }
 .summary p { margin: 8px 0 0; font-size: 20px; line-height: 1.6; font-weight: 500; }
 .summary .summary-note { font-size: 12px; color: #a8a8a2; font-weight: 400; }
-#themes-section { display: flex; flex-direction: column; gap: 14px; }
-#themes-section[hidden] { display: none; }
-.themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
 
 /* KRX sector / theme indices */
 .stack { display: flex; flex-direction: column; gap: 14px; }

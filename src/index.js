@@ -2,13 +2,12 @@
 //   node src/index.js                 → today (KST)
 //   node src/index.js --date 20261224 → a specific trading day
 //   node src/index.js --lookback 250  → longer history (enables "52주 신고가")
-//   node src/index.js --no-ai         → skip the Claude summary step
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CONFIG, MARKETS } from './config.js';
 import { fetchStocks, getHistory, fetchIndex, fetchInvestorTotals, fetchNetBuyByStock } from './krx.js';
 import { fetchDisclosures } from './dart.js';
-import { summarize } from './summarize.js';
+import { buildSummary } from './brief.js';
 import { collectThemes } from './themes.js';
 import { selectIssues, pickTop, CATEGORY } from './select.js';
 import { todayKST, nowKSTIso, dashed, readJson, writeJson, log } from './util.js';
@@ -16,10 +15,9 @@ import { todayKST, nowKSTIso, dashed, readJson, writeJson, log } from './util.js
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 function parseArgs(argv) {
-  const args = { date: null, lookback: CONFIG.lookbackDays, out: path.join(ROOT, 'data'), ai: true };
+  const args = { date: null, lookback: CONFIG.lookbackDays, out: path.join(ROOT, 'data') };
   for (let i = 0; i < argv.length; i++) {
-    if (argv[i] === '--no-ai') args.ai = false;
-    else if (argv[i] === '--date') args.date = argv[++i]?.replace(/-/g, '');
+    if (argv[i] === '--date') args.date = argv[++i]?.replace(/-/g, '');
     else if (argv[i] === '--lookback') args.lookback = Number(argv[++i]);
     else if (argv[i] === '--out') args.out = path.resolve(argv[++i]);
   }
@@ -113,8 +111,7 @@ async function main() {
       prices: 'KRX 정보데이터시스템',
       disclosures: process.env.DART_API_KEY ? '금융감독원 DART' : null,
     },
-    summary: null, // "오늘의 한 줄" — filled by the AI summary step
-    themes: [], // disclosure-grounded groups, filled by the AI summary step
+    summary: null, // "오늘의 한 줄" — fixed template, see brief.js
     sectorThemes, // KRX sector/theme indices: { up, down, all }
     market,
     categoryCounts,
@@ -140,9 +137,8 @@ async function main() {
     ),
   };
 
-  // 5. AI summary (skipped with --no-ai; failures never stop the batch).
-  if (args.ai) await summarize(report);
-  else log('  AI summary skipped (--no-ai)');
+  // 5. "오늘의 한 줄" from the numbers above (template, no external calls).
+  report.summary = buildSummary(report);
 
   const dailyFile = path.join(args.out, 'daily', `${report.date}.json`);
   await writeJson(dailyFile, report, true);

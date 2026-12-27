@@ -70,7 +70,6 @@ export function selectIssues({ market, stocks, history, flows, disclosures }) {
         labels: [],
         flows: {},
         disclosures: [],
-        reason: null, // filled later by the AI summary step
         score: 0,
       };
       byCode.set(s.code, it);

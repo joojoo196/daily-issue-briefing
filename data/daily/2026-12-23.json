@@ -1,12 +1,11 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-27T12:58:17.657+09:00",
+  "generatedAt": "2026-12-27T13:37:45.854+09:00",
   "sources": {
     "prices": "KRX 정보데이터시스템",
     "disclosures": null
   },
-  "summary": null,
-  "themes": [],
+  "summary": "코스피는 0.97% 올라 5,223.44, 코스닥은 0.50% 내려 740.53에 마감했습니다. 코스피에서는 기관(9,561억 원)과 외국인(293억 원)이 순매수하고, 개인(1.00조 원)은 순매도했습니다. 업종·테마는 건설(+3.00%)·유틸리티(+2.70%)·게임(+2.66%)가 강했고, 기술이전 바이오(−1.51%)·반도체(−0.72%)·AI 반도체(−0.28%)가 약했습니다. 이슈 종목 가운데 상한가 6개, 하한가 1개입니다.",
   "sectorThemes": {
     "up": [
       {
@@ -486,7 +485,6 @@
       ],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 59.7
     },
     {
@@ -511,7 +509,6 @@
       ],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 55.8
     },
     {
@@ -536,7 +533,6 @@
       ],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 54.8
     },
     {
@@ -565,7 +561,6 @@
         "foreign": -8626874915
       },
       "disclosures": [],
-      "reason": null,
       "score": 53.1,
       "valueRank": 9
     },
@@ -591,7 +586,6 @@
       ],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 53
     },
     {
@@ -615,7 +609,6 @@
       ],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 48.1
     },
     {
@@ -640,7 +633,6 @@
       ],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 47.9,
       "valueRank": 6
     },
@@ -670,7 +662,6 @@
         "institution": -4346087850
       },
       "disclosures": [],
-      "reason": null,
       "score": 44.7,
       "valueRank": 13
     },
@@ -695,7 +686,6 @@
       ],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 43.4
     },
     {
@@ -718,7 +708,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 43.1
     },
     {
@@ -741,7 +730,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 38
     },
     {
@@ -764,7 +752,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 36.3
     },
     {
@@ -787,7 +774,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 33.5
     },
     {
@@ -810,7 +796,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 33.2
     },
     {
@@ -832,7 +817,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 33
     },
     {
@@ -855,7 +839,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 32.6
     },
     {
@@ -886,7 +869,6 @@
         "institution": -25711450920
       },
       "disclosures": [],
-      "reason": null,
       "score": 29,
       "valueRank": 2
     },
@@ -909,7 +891,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 28
     },
     {
@@ -939,7 +920,6 @@
         "institution": 14836331600
       },
       "disclosures": [],
-      "reason": null,
       "score": 27.7,
       "valueRank": 1
     },
@@ -963,7 +943,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 26.9
     },
     {
@@ -992,7 +971,6 @@
         "institution": 51177390500
       },
       "disclosures": [],
-      "reason": null,
       "score": 25.9,
       "valueRank": 5
     },
@@ -1023,7 +1001,6 @@
         "institution": 10201855850
       },
       "disclosures": [],
-      "reason": null,
       "score": 25.4,
       "valueRank": 7
     },
@@ -1051,7 +1028,6 @@
         "foreign": 3892755855
       },
       "disclosures": [],
-      "reason": null,
       "score": 24.7
     },
     {
@@ -1074,7 +1050,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 24.1
     },
     {
@@ -1096,7 +1071,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 23.6
     },
     {
@@ -1118,7 +1092,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 23.4
     },
     {
@@ -1140,7 +1113,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 23.2
     },
     {
@@ -1162,7 +1134,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 22.8
     },
     {
@@ -1191,7 +1162,6 @@
         "institution": 33348130500
       },
       "disclosures": [],
-      "reason": null,
       "score": 21.6,
       "valueRank": 15
     },
@@ -1214,7 +1184,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 20.9
     },
     {
@@ -1237,7 +1206,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 20.8,
       "valueRank": 10
     },
@@ -1268,7 +1236,6 @@
         "institution": 6967397925
       },
       "disclosures": [],
-      "reason": null,
       "score": 20.8,
       "valueRank": 12
     },
@@ -1295,7 +1262,6 @@
         "institution": 3993542000
       },
       "disclosures": [],
-      "reason": null,
       "score": 20.3
     },
     {
@@ -1323,7 +1289,6 @@
         "institution": 22400427500
       },
       "disclosures": [],
-      "reason": null,
       "score": 19.9
     },
     {
@@ -1351,7 +1316,6 @@
         "foreign": 9399319225
       },
       "disclosures": [],
-      "reason": null,
       "score": 19.8,
       "valueRank": 15
     },
@@ -1379,7 +1343,6 @@
         "foreign": 6807856300
       },
       "disclosures": [],
-      "reason": null,
       "score": 19.1
     },
     {
@@ -1401,7 +1364,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 17.8
     },
     {
@@ -1423,7 +1385,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 17.8
     },
     {
@@ -1451,7 +1412,6 @@
         "institution": 5441413450
       },
       "disclosures": [],
-      "reason": null,
       "score": 17.6
     },
     {
@@ -1473,7 +1433,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 17.2,
       "valueRank": 19
     },
@@ -1496,7 +1455,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 17.1
     },
     {
@@ -1518,7 +1476,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 16.9
     },
     {
@@ -1544,7 +1501,6 @@
         "institution": -6752191650
       },
       "disclosures": [],
-      "reason": null,
       "score": 16.7
     },
     {
@@ -1573,7 +1529,6 @@
         "institution": 7876153000
       },
       "disclosures": [],
-      "reason": null,
       "score": 16.6,
       "valueRank": 4
     },
@@ -1596,7 +1551,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 16.4
     },
     {
@@ -1625,7 +1579,6 @@
         "institution": 242056365100
       },
       "disclosures": [],
-      "reason": null,
       "score": 15.6,
       "valueRank": 1
     },
@@ -1655,7 +1608,6 @@
         "institution": 21019156700
       },
       "disclosures": [],
-      "reason": null,
       "score": 15.6,
       "valueRank": 3
     },
@@ -1678,7 +1630,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 15.4
     },
     {
@@ -1707,7 +1658,6 @@
         "institution": 23818050250
       },
       "disclosures": [],
-      "reason": null,
       "score": 15.2,
       "valueRank": 6
     },
@@ -1730,7 +1680,6 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "reason": null,
       "score": 14.8,
       "valueRank": 3
     }

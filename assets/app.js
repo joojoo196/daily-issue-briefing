@@ -136,22 +136,6 @@ function renderSummary() {
   const r = state.report;
   $('summary').hidden = !r.summary;
   if (r.summary) $('summary-text').textContent = r.summary;
-
-  const themes = r.themes ?? [];
-  $('themes-section').hidden = themes.length === 0;
-  $('themes').innerHTML = themes
-    .map(
-      (t) => `<div class="card">
-      <div style="display:flex;justify-content:space-between;gap:8px"><b>${esc(t.name)}</b>${
-        t.avgRate != null ? `<b class="num ${dirClass(t.avgRate)}">평균 ${signed(t.avgRate, 1)}%</b>` : ''
-      }</div>
-      ${t.reason ? `<p class="why" style="margin:8px 0 0">${esc(t.reason)}</p>` : ''}
-      <div class="tags">${(t.stocks ?? [])
-        .map((s) => `<span class="tag ${dirClass(s.changeRate)}">${esc(s.name)} ${signed(s.changeRate, 1)}%</span>`)
-        .join('')}</div>
-    </div>`,
-    )
-    .join('');
 }
 
 function themeItem(t, dir) {
@@ -243,7 +227,7 @@ function rowHtml(i) {
     tags.push(`<span class="tag ${UP_CATS.has(c) ? 'up' : DOWN_CATS.has(c) ? 'down' : ''}">${esc(label)}</span>`);
   }
   // Only meaningful when disclosures were actually collected that day.
-  if (src.disclosures && !(i.disclosures?.length) && !i.reason) tags.push('<span class="tag warn">재료 미확인</span>');
+  if (src.disclosures && !(i.disclosures?.length)) tags.push('<span class="tag warn">재료 미확인</span>');
 
   const links = (i.disclosures ?? []).map(
     (d) => `<a href="${safeUrl(d.url)}" target="_blank" rel="noopener"><span class="src">공시</span>${esc(d.title)}</a>`,
@@ -258,8 +242,7 @@ function rowHtml(i) {
     <td class="c-num c-metric" data-label="거래량">${i.volumeRatio != null ? `${i.volumeRatio}배` : '–'}</td>
     <td class="c-num c-metric ${dirClass(i.return5d)}" data-label="5일">${i.return5d != null ? `${signed(i.return5d, 1)}%` : '–'}</td>
     <td class="c-info">${[
-      i.reason ? `<div class="why">${esc(i.reason)}</div>` : '',
-      fact ? `<div class="why${i.reason ? ' sub' : ''}">${esc(fact)}</div>` : '',
+      fact ? `<div class="why">${esc(fact)}</div>` : '',
       tags.length ? `<div class="tags">${tags.join('')}</div>` : '',
       links.length ? `<div class="links">${links.join('')}</div>` : '',
     ].join('')}</td>
