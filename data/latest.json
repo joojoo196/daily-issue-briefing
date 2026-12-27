@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-27T13:37:59.085+09:00",
+  "generatedAt": "2026-12-27T13:51:39.952+09:00",
   "sources": {
     "prices": "KRX 정보데이터시스템",
     "disclosures": null
@@ -514,7 +514,9 @@
       ],
       "flows": {},
       "disclosures": [],
-      "score": 51.4
+      "score": 51.4,
+      "industry": "유통",
+      "themes": []
     },
     {
       "code": "123840",
@@ -537,7 +539,9 @@
       ],
       "flows": {},
       "disclosures": [],
-      "score": 48.7
+      "score": 48.7,
+      "industry": "음식료·담배",
+      "themes": []
     },
     {
       "code": "027360",
@@ -561,7 +565,9 @@
       "flows": {},
       "disclosures": [],
       "score": 46.9,
-      "valueRank": 3
+      "valueRank": 3,
+      "industry": "금융",
+      "themes": []
     },
     {
       "code": "090460",
@@ -585,7 +591,9 @@
       "flows": {},
       "disclosures": [],
       "score": 46.7,
-      "valueRank": 12
+      "valueRank": 12,
+      "industry": "전기·전자",
+      "themes": []
     },
     {
       "code": "002780",
@@ -607,7 +615,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 41.2
+      "score": 41.2,
+      "industry": "건설",
+      "themes": []
     },
     {
       "code": "328130",
@@ -637,7 +647,11 @@
       },
       "disclosures": [],
       "score": 37.5,
-      "valueRank": 14
+      "valueRank": 14,
+      "industry": "IT 서비스",
+      "themes": [
+        "헬스케어"
+      ]
     },
     {
       "code": "0015G0",
@@ -661,7 +675,9 @@
       "flows": {},
       "disclosures": [],
       "score": 31.7,
-      "valueRank": 20
+      "valueRank": 20,
+      "industry": "의료·정밀기기",
+      "themes": []
     },
     {
       "code": "347860",
@@ -682,7 +698,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 31.6
+      "score": 31.6,
+      "industry": "IT 서비스",
+      "themes": []
     },
     {
       "code": "0158J0",
@@ -713,7 +731,9 @@
       },
       "disclosures": [],
       "score": 29.5,
-      "valueRank": 1
+      "valueRank": 1,
+      "industry": "IT 서비스",
+      "themes": []
     },
     {
       "code": "321260",
@@ -734,7 +754,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 29.5
+      "score": 29.5,
+      "industry": "전기·전자",
+      "themes": []
     },
     {
       "code": "047400",
@@ -755,7 +777,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 29.1
+      "score": 29.1,
+      "industry": "비금속",
+      "themes": []
     },
     {
       "code": "0012G0",
@@ -778,7 +802,9 @@
       "flows": {},
       "disclosures": [],
       "score": 29.1,
-      "valueRank": 12
+      "valueRank": 12,
+      "industry": "IT 서비스",
+      "themes": []
     },
     {
       "code": "393890",
@@ -800,7 +826,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 28.9
+      "score": 28.9,
+      "industry": "전기·전자",
+      "themes": []
     },
     {
       "code": "476040",
@@ -822,7 +850,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 28.9
+      "score": 28.9,
+      "industry": "일반서비스",
+      "themes": []
     },
     {
       "code": "000910",
@@ -844,7 +874,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 27.6
+      "score": 27.6,
+      "industry": "비금속",
+      "themes": []
     },
     {
       "code": "100790",
@@ -867,7 +899,9 @@
       "flows": {},
       "disclosures": [],
       "score": 26.3,
-      "valueRank": 5
+      "valueRank": 5,
+      "industry": "금융",
+      "themes": []
     },
     {
       "code": "263860",
@@ -895,7 +929,9 @@
       },
       "disclosures": [],
       "score": 26,
-      "valueRank": 6
+      "valueRank": 6,
+      "industry": "IT 서비스",
+      "themes": []
     },
     {
       "code": "098070",
@@ -917,7 +953,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 25.9
+      "score": 25.9,
+      "industry": "금속",
+      "themes": []
     },
     {
       "code": "126640",
@@ -940,7 +978,9 @@
       "flows": {},
       "disclosures": [],
       "score": 25.9,
-      "valueRank": 9
+      "valueRank": 9,
+      "industry": "운송장비·부품",
+      "themes": []
     },
     {
       "code": "229640",
@@ -966,7 +1006,9 @@
         "foreign": -14333524725
       },
       "disclosures": [],
-      "score": 25.4
+      "score": 25.4,
+      "industry": "기타금융",
+      "themes": []
     },
     {
       "code": "377030",
@@ -987,7 +1029,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 25.3
+      "score": 25.3,
+      "industry": "IT 서비스",
+      "themes": []
     },
     {
       "code": "002870",
@@ -1008,7 +1052,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 22.1
+      "score": 22.1,
+      "industry": "유통",
+      "themes": []
     },
     {
       "code": "0159M0",
@@ -1031,7 +1077,9 @@
       "flows": {},
       "disclosures": [],
       "score": 21.9,
-      "valueRank": 16
+      "valueRank": 16,
+      "industry": "음식료·담배",
+      "themes": []
     },
     {
       "code": "127120",
@@ -1059,7 +1107,11 @@
         "institution": 3243580225
       },
       "disclosures": [],
-      "score": 21.4
+      "score": 21.4,
+      "industry": "일반서비스",
+      "themes": [
+        "헬스케어"
+      ]
     },
     {
       "code": "064400",
@@ -1088,7 +1140,11 @@
       },
       "disclosures": [],
       "score": 20.6,
-      "valueRank": 5
+      "valueRank": 5,
+      "industry": "IT 서비스",
+      "themes": [
+        "소버린 AI"
+      ]
     },
     {
       "code": "274090",
@@ -1109,7 +1165,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 20.5
+      "score": 20.5,
+      "industry": "운송장비·부품",
+      "themes": []
     },
     {
       "code": "0091L0",
@@ -1138,7 +1196,9 @@
       },
       "disclosures": [],
       "score": 18.3,
-      "valueRank": 2
+      "valueRank": 2,
+      "industry": "IT 서비스",
+      "themes": []
     },
     {
       "code": "199480",
@@ -1159,7 +1219,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 18.2
+      "score": 18.2,
+      "industry": "IT 서비스",
+      "themes": []
     },
     {
       "code": "018260",
@@ -1186,7 +1248,11 @@
       },
       "disclosures": [],
       "score": 18.1,
-      "valueRank": 7
+      "valueRank": 7,
+      "industry": "IT 서비스",
+      "themes": [
+        "소버린 AI"
+      ]
     },
     {
       "code": "474610",
@@ -1207,7 +1273,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 17.8
+      "score": 17.8,
+      "industry": "금속",
+      "themes": []
     },
     {
       "code": "066570",
@@ -1234,7 +1302,11 @@
       },
       "disclosures": [],
       "score": 17.5,
-      "valueRank": 9
+      "valueRank": 9,
+      "industry": "전기·전자",
+      "themes": [
+        "경기소비재"
+      ]
     },
     {
       "code": "212560",
@@ -1255,7 +1327,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 17.5
+      "score": 17.5,
+      "industry": "운송장비·부품",
+      "themes": []
     },
     {
       "code": "307950",
@@ -1277,7 +1351,9 @@
       "flows": {},
       "disclosures": [],
       "score": 17.4,
-      "valueRank": 13
+      "valueRank": 13,
+      "industry": "IT 서비스",
+      "themes": []
     },
     {
       "code": "480200",
@@ -1299,7 +1375,9 @@
       "flows": {},
       "disclosures": [],
       "score": 17.2,
-      "valueRank": 4
+      "valueRank": 4,
+      "industry": "IT 서비스",
+      "themes": []
     },
     {
       "code": "356680",
@@ -1326,7 +1404,9 @@
       },
       "disclosures": [],
       "score": 17.1,
-      "valueRank": 11
+      "valueRank": 11,
+      "industry": "IT 서비스",
+      "themes": []
     },
     {
       "code": "456010",
@@ -1353,7 +1433,9 @@
       },
       "disclosures": [],
       "score": 16.7,
-      "valueRank": 13
+      "valueRank": 13,
+      "industry": "전기·전자",
+      "themes": []
     },
     {
       "code": "005380",
@@ -1375,7 +1457,12 @@
       "flows": {},
       "disclosures": [],
       "score": 16.2,
-      "valueRank": 4
+      "valueRank": 4,
+      "industry": "운송장비·부품",
+      "themes": [
+        "자동차",
+        "전기차"
+      ]
     },
     {
       "code": "005930",
@@ -1404,7 +1491,13 @@
       },
       "disclosures": [],
       "score": 16.1,
-      "valueRank": 1
+      "valueRank": 1,
+      "industry": "전기·전자",
+      "themes": [
+        "소버린 AI",
+        "AI 반도체",
+        "반도체"
+      ]
     },
     {
       "code": "067920",
@@ -1425,7 +1518,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 15.4
+      "score": 15.4,
+      "industry": "IT 서비스",
+      "themes": []
     },
     {
       "code": "005935",
@@ -1454,7 +1549,9 @@
       },
       "disclosures": [],
       "score": 14.9,
-      "valueRank": 3
+      "valueRank": 3,
+      "industry": "전기·전자",
+      "themes": []
     },
     {
       "code": "151860",
@@ -1475,7 +1572,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 14.8
+      "score": 14.8,
+      "industry": "운송장비·부품",
+      "themes": []
     },
     {
       "code": "000660",
@@ -1504,7 +1603,13 @@
       },
       "disclosures": [],
       "score": 14.1,
-      "valueRank": 2
+      "valueRank": 2,
+      "industry": "전기·전자",
+      "themes": [
+        "소버린 AI",
+        "AI 반도체",
+        "반도체"
+      ]
     },
     {
       "code": "031820",
@@ -1525,7 +1630,9 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 14
+      "score": 14,
+      "industry": "IT 서비스",
+      "themes": []
     },
     {
       "code": "402340",
@@ -1554,7 +1661,9 @@
       },
       "disclosures": [],
       "score": 13.9,
-      "valueRank": 8
+      "valueRank": 8,
+      "industry": "기타금융",
+      "themes": []
     },
     {
       "code": "483650",
@@ -1575,7 +1684,11 @@
       "labels": [],
       "flows": {},
       "disclosures": [],
-      "score": 13.7
+      "score": 13.7,
+      "industry": "화학",
+      "themes": [
+        "필수소비재"
+      ]
     },
     {
       "code": "012330",
@@ -1604,7 +1717,11 @@
       },
       "disclosures": [],
       "score": 13.6,
-      "valueRank": 10
+      "valueRank": 10,
+      "industry": "운송장비·부품",
+      "themes": [
+        "자동차"
+      ]
     },
     {
       "code": "009150",
@@ -1633,7 +1750,12 @@
       },
       "disclosures": [],
       "score": 13.2,
-      "valueRank": 6
+      "valueRank": 6,
+      "industry": "전기·전자",
+      "themes": [
+        "소버린 AI",
+        "AI 반도체"
+      ]
     },
     {
       "code": "253590",
@@ -1658,7 +1780,9 @@
         "foreign": 5168218220
       },
       "disclosures": [],
-      "score": 12.6
+      "score": 12.6,
+      "industry": "기계·장비",
+      "themes": []
     },
     {
       "code": "038500",
@@ -1680,7 +1804,11 @@
       "flows": {},
       "disclosures": [],
       "score": 12.5,
-      "valueRank": 17
+      "valueRank": 17,
+      "industry": "비금속",
+      "themes": [
+        "건설"
+      ]
     },
     {
       "code": "053800",
@@ -1709,7 +1837,11 @@
       },
       "disclosures": [],
       "score": 12.3,
-      "valueRank": 7
+      "valueRank": 7,
+      "industry": "IT 서비스",
+      "themes": [
+        "인터넷"
+      ]
     }
   ],
   "topDisclosures": [],

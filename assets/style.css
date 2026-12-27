@@ -176,6 +176,8 @@ main.wrap { display: flex; flex-direction: column; gap: 28px; padding-top: 32px;
 .tag { background: var(--soft); padding: 3px 8px; border-radius: 6px; color: var(--ink-2); }
 .tag.up { background: var(--up-bg); color: var(--up-ink); }
 .tag.down { background: var(--down-bg); color: var(--down-ink); }
+.tag.group { background: transparent; border: 1px solid var(--line-2); color: var(--muted); padding: 2px 7px; }
+.tag.group::before { content: '#'; margin-right: 1px; opacity: 0.6; }
 .tag.warn { background: var(--warn-bg); color: var(--warn-ink); }
 .links { display: flex; flex-direction: column; gap: 4px; margin-top: 8px; font-size: 13px; }
 .links a { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; display: block; }

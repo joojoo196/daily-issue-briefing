@@ -5,7 +5,7 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CONFIG, MARKETS } from './config.js';
-import { fetchStocks, getHistory, fetchIndex, fetchInvestorTotals, fetchNetBuyByStock } from './krx.js';
+import { fetchStocks, getHistory, fetchIndex, fetchInvestorTotals, fetchNetBuyByStock, fetchIndustries } from './krx.js';
 import { fetchDisclosures } from './dart.js';
 import { buildSummary } from './brief.js';
 import { collectThemes } from './themes.js';
@@ -92,12 +92,29 @@ async function main() {
 
   // 4b. Rising / falling themes from KRX sector & theme indices.
   let sectorThemes = null;
+  let membership = new Map();
   try {
-    sectorThemes = await collectThemes(date);
-    if (sectorThemes) log(`  Themes: up ${sectorThemes.up.map((t) => t.name).join(', ') || '-'} / down ${sectorThemes.down.map((t) => t.name).join(', ') || '-'}`);
+    const t = await collectThemes(date);
+    if (t) {
+      sectorThemes = t.report;
+      membership = t.membership;
+      log(`  Themes: up ${sectorThemes.up.map((x) => x.name).join(', ') || '-'} / down ${sectorThemes.down.map((x) => x.name).join(', ') || '-'}`);
+    }
   } catch (e) {
     log(`  Themes failed: ${e.message}`);
   }
+
+  // 4c. What each issue stock belongs to: KRX 업종 (every stock) and the KRX
+  // theme/sector indices it is a constituent of (mostly large caps).
+  for (const m of MARKETS) {
+    try {
+      const industries = await fetchIndustries(m.id, date);
+      for (const it of issues.filter((i) => i.market === m.name)) it.industry = industries.get(it.code) ?? null;
+    } catch (e) {
+      log(`  Industries failed (${m.name}): ${e.message}`);
+    }
+  }
+  for (const it of issues) it.themes = (membership.get(it.code) ?? []).map((t) => t.name);
 
   const categoryCounts = Object.fromEntries(
     Object.values(CATEGORY).map((c) => [c, issues.filter((i) => i.categories.includes(c)).length]),

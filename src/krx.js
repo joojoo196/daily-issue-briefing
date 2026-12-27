@@ -16,7 +16,7 @@ async function krx(params, attempt = 1) {
     const res = await fetch(URL, { method: 'POST', headers: HEADERS, body: new URLSearchParams(params) });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const json = await res.json();
-    return json.OutBlock_1 ?? json.output ?? [];
+    return json.OutBlock_1 ?? json.output ?? json.block1 ?? [];
   } catch (e) {
     if (attempt >= 3) throw new Error(`KRX ${params.bld} failed: ${e.message}`);
     await sleep(1000 * attempt);
@@ -103,6 +103,18 @@ export async function fetchIndex(market, date) {
     change: sign * Math.abs(num(r.CMPPREVDD_IDX) ?? 0),
     rate: sign * Math.abs(num(r.FLUC_RT) ?? 0),
   };
+}
+
+/** KRX 업종 (industry) of every stock in one market → Map(code → 업종명). */
+export async function fetchIndustries(marketId, date) {
+  const rows = await krx({
+    bld: 'dbms/MDC/STAT/standard/MDCSTAT03901',
+    mktId: marketId,
+    trdDd: date,
+    money: '1',
+    csvxls_isNo: 'false',
+  });
+  return new Map(rows.map((r) => [r.ISU_SRT_CD, r.IDX_IND_NM?.trim()]).filter(([, v]) => v));
 }
 
 /** Every index in one KRX index list (e.g. '01' KRX, '04' 테마) for one day. */

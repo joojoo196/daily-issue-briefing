@@ -14,6 +14,7 @@ npm run serve      # http://localhost:8080
 - 시장·분류 필터, 종목 검색, 20개씩 더 보기, 시장별 순매수 상위를 지원합니다.
 - 좁은 화면(640px 이하)에서는 표가 종목별 카드로 바뀝니다.
 - 종목별 등락 원인은 그 종목의 DART 공시 제목과 원문 링크로 보여 줍니다.
+- 이슈 정보 칸의 `#반도체`, `#전기·전자` 같은 꼬리표는 그 종목이 **속한** 테마·업종입니다 (KRX 테마·섹터 지수 구성종목 → KRX 업종 순, 최대 3개). 그 테마 때문에 움직였다는 뜻은 아닙니다. 테마 지수는 대형주 위주라 소형주에는 대개 업종만 붙습니다.
 - 공시를 수집한 날, 공시가 없는 종목에는 "재료 미확인" 표시가 붙습니다.
 
 ### 배포 (GitHub Pages)
@@ -100,6 +101,7 @@ AI를 쓰지 않고, 그날 모은 숫자를 정해진 문장 틀에 넣어 만�
   "issues": [{
     "code", "name", "market", "close", "changeRate", "tradingValue",
     "volumeRatio", "return5d", "categories", "labels", "flows",
+    "industry": "전기·전자", "themes": ["반도체", "AI 반도체"],
     "disclosures": [{ "title", "url" }],
     "score"
   }],

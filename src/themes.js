@@ -4,7 +4,8 @@ import { fetchIndexGroup, fetchIndexConstituents } from './krx.js';
 import { log } from './util.js';
 
 /**
- * Returns { up: [...], down: [...], all: [...] } or null when no index data.
+ * Returns { report: { up, down, all }, membership: Map(code → [{name, kind, rate}]) },
+ * or null when no index data.
  * `all` is every configured index sorted by change; `up`/`down` are the top
  * movers in each direction with constituent breadth and leading stocks.
  */
@@ -30,28 +31,39 @@ export async function collectThemes(date) {
   const up = all.filter((t) => t.rate > 0).slice(0, THEME_TOP);
   const down = all.filter((t) => t.rate < 0).reverse().slice(0, THEME_TOP);
 
-  // Constituents only for the featured ones (≤ 10 requests).
+  // Constituents of every index (≈27 requests): breadth/leaders for the featured
+  // ones, and a code → [theme] map so each issue stock can show what it belongs to.
+  const membership = new Map();
+  for (const t of all) {
+    try {
+      t.members = (await fetchIndexConstituents(t.id, date)).filter((m) => m.rate !== null);
+    } catch (e) {
+      log(`  constituents failed for ${t.index}: ${e.message}`);
+      t.members = null;
+    }
+    for (const m of t.members ?? []) {
+      if (!membership.has(m.code)) membership.set(m.code, []);
+      membership.get(m.code).push({ name: t.name, kind: t.kind, rate: t.rate });
+    }
+  }
   for (const [list, dir] of [[up, 1], [down, -1]]) {
     for (const t of list) {
-      try {
-        const members = (await fetchIndexConstituents(t.id, date)).filter((m) => m.rate !== null);
-        t.breadth = {
-          total: members.length,
-          up: members.filter((m) => m.rate > 0).length,
-          down: members.filter((m) => m.rate < 0).length,
-        };
-        t.leaders = members
-          .filter((m) => m.rate * dir > 0)
-          .sort((a, b) => (b.rate - a.rate) * dir)
-          .slice(0, THEME_LEADERS);
-      } catch (e) {
-        log(`  constituents failed for ${t.index}: ${e.message}`);
-        t.breadth = null;
-        t.leaders = [];
-      }
+      const members = t.members;
+      t.breadth = members && {
+        total: members.length,
+        up: members.filter((m) => m.rate > 0).length,
+        down: members.filter((m) => m.rate < 0).length,
+      };
+      t.leaders = (members ?? [])
+        .filter((m) => m.rate * dir > 0)
+        .sort((a, b) => (b.rate - a.rate) * dir)
+        .slice(0, THEME_LEADERS);
     }
   }
 
-  const strip = ({ id, ...rest }) => rest;
-  return { up: up.map(strip), down: down.map(strip), all: all.map(({ name, kind, rate }) => ({ name, kind, rate })) };
+  const strip = ({ id, members, ...rest }) => rest;
+  return {
+    report: { up: up.map(strip), down: down.map(strip), all: all.map(({ name, kind, rate }) => ({ name, kind, rate })) },
+    membership,
+  };
 }

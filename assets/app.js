@@ -299,6 +299,12 @@ function rowHtml(i) {
     const label = c === '신고가' || c === '신저가' ? i.labels.find((l) => l.includes(c)) ?? c : c;
     tags.push(`<span class="tag ${UP_CATS.has(c) ? 'up' : DOWN_CATS.has(c) ? 'down' : ''}">${esc(label)}</span>`);
   }
+  // What the stock belongs to (not why it moved): KRX theme indices, then KRX 업종.
+  const groups = [...new Set([...(i.themes ?? []), ...(i.industry ? [i.industry] : [])])].slice(0, 3);
+  for (const g of groups) {
+    const isTheme = (i.themes ?? []).includes(g);
+    tags.push(`<span class="tag group" title="${isTheme ? 'KRX 테마·섹터 지수 구성종목' : 'KRX 업종 분류'}">${esc(g)}</span>`);
+  }
   // Only meaningful when disclosures were actually collected that day.
   if (src.disclosures && !(i.disclosures?.length)) tags.push('<span class="tag warn">재료 미확인</span>');
 
