@@ -93,15 +93,88 @@ function renderAll() {
 function renderDateNav() {
   const { dates, report } = state;
   const i = dates.indexOf(report.date);
-  const sel = $('date-select');
-  sel.innerHTML = dates.map((d) => `<option value="${esc(d)}"${d === report.date ? ' selected' : ''}>${esc(d)}</option>`).join('');
-  sel.onchange = () => (location.search = `?date=${sel.value}`);
+  $('cal-label').textContent = report.date.replaceAll('-', '.');
+  setupCalendar();
   const prev = dates[i + 1];
   const next = dates[i - 1];
   $('prev').hidden = !prev;
   $('next').hidden = !next;
   if (prev) $('prev').href = `?date=${prev}`;
   if (next) $('next').href = `?date=${next}`;
+}
+
+// ---------- calendar ----------
+const cal = { month: null, bound: false }; // month: "YYYY-MM"
+
+const monthOf = (iso) => iso.slice(0, 7);
+function shiftMonth(ym, delta) {
+  const [y, m] = ym.split('-').map(Number);
+  const d = new Date(Date.UTC(y, m - 1 + delta, 1));
+  return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}`;
+}
+
+function renderCalendar() {
+  const have = new Set(state.dates);
+  const first = monthOf(state.dates[state.dates.length - 1]);
+  const last = monthOf(state.dates[0]);
+  const [y, m] = cal.month.split('-').map(Number);
+  $('cal-title').textContent = `${y}년 ${m}월`;
+  $('cal-prev').disabled = cal.month <= first;
+  $('cal-next').disabled = cal.month >= last;
+
+  const lead = new Date(Date.UTC(y, m - 1, 1)).getUTCDay();
+  const days = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  const cells = Array.from({ length: lead }, () => '<span></span>');
+  for (let d = 1; d <= days; d++) {
+    const iso = `${cal.month}-${String(d).padStart(2, '0')}`;
+    const wd = (lead + d - 1) % 7;
+    const cls = wd === 0 ? ' sun' : wd === 6 ? ' sat' : '';
+    if (have.has(iso)) {
+      const cur = iso === state.report.date;
+      cells.push(`<a class="cal-day on${cur ? ' cur' : ''}${cls}" href="?date=${iso}" aria-label="${esc(dateLabel(iso))}${cur ? ', 보고 있는 날짜' : ''}"${cur ? ' aria-current="date"' : ''}>${d}</a>`);
+    } else {
+      cells.push(`<span class="cal-day${cls}" aria-hidden="true">${d}</span>`);
+    }
+  }
+  $('cal-days').innerHTML = cells.join('');
+}
+
+function openCalendar(open) {
+  $('cal').hidden = !open;
+  $('cal-btn').setAttribute('aria-expanded', String(open));
+  if (open) {
+    cal.month = monthOf(state.report.date);
+    renderCalendar();
+    // Open toward whichever side has room (button sits left on phones, right on desktop).
+    const el = $('cal');
+    el.classList.remove('left');
+    if (el.getBoundingClientRect().left < 8) el.classList.add('left');
+    ($('cal-days').querySelector('.cur') ?? $('cal-days').querySelector('a') ?? $('cal-prev')).focus();
+  }
+}
+
+function setupCalendar() {
+  if (cal.bound) return;
+  cal.bound = true;
+  $('cal-btn').onclick = () => openCalendar($('cal').hidden);
+  $('cal-prev').onclick = () => { cal.month = shiftMonth(cal.month, -1); renderCalendar(); };
+  $('cal-next').onclick = () => { cal.month = shiftMonth(cal.month, 1); renderCalendar(); };
+  document.addEventListener('click', (e) => {
+    if (!$('cal').hidden && !e.target.closest('.cal-wrap')) openCalendar(false);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !$('cal').hidden) { openCalendar(false); $('cal-btn').focus(); }
+  });
+  // Arrow keys move between days that have a briefing.
+  $('cal-days').addEventListener('keydown', (e) => {
+    const step = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -1, ArrowDown: 1 }[e.key];
+    if (!step) return;
+    const links = [...$('cal-days').querySelectorAll('a')];
+    const i = links.indexOf(document.activeElement);
+    if (i < 0) return;
+    e.preventDefault();
+    links[Math.min(Math.max(i + step, 0), links.length - 1)].focus();
+  });
 }
 
 function indexCard(m) {
