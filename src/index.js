@@ -9,6 +9,7 @@ import { CONFIG, MARKETS } from './config.js';
 import { fetchStocks, getHistory, fetchIndex, fetchInvestorTotals, fetchNetBuyByStock } from './krx.js';
 import { fetchDisclosures } from './dart.js';
 import { summarize } from './summarize.js';
+import { collectThemes } from './themes.js';
 import { selectIssues, pickTop, CATEGORY } from './select.js';
 import { todayKST, nowKSTIso, dashed, readJson, writeJson, log } from './util.js';
 
@@ -91,6 +92,15 @@ async function main() {
   const issues = pickTop(allIssues);
   log(`  Candidates ${allIssues.length} → ${issues.length} issues`);
 
+  // 4b. Rising / falling themes from KRX sector & theme indices.
+  let sectorThemes = null;
+  try {
+    sectorThemes = await collectThemes(date);
+    if (sectorThemes) log(`  Themes: up ${sectorThemes.up.map((t) => t.name).join(', ') || '-'} / down ${sectorThemes.down.map((t) => t.name).join(', ') || '-'}`);
+  } catch (e) {
+    log(`  Themes failed: ${e.message}`);
+  }
+
   const categoryCounts = Object.fromEntries(
     Object.values(CATEGORY).map((c) => [c, issues.filter((i) => i.categories.includes(c)).length]),
   );
@@ -104,7 +114,8 @@ async function main() {
       disclosures: process.env.DART_API_KEY ? '금융감독원 DART' : null,
     },
     summary: null, // "오늘의 한 줄" — filled by the AI summary step
-    themes: [], // filled by the AI summary step
+    themes: [], // disclosure-grounded groups, filled by the AI summary step
+    sectorThemes, // KRX sector/theme indices: { up, down, all }
     market,
     categoryCounts,
     issues,

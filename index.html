@@ -52,8 +52,29 @@
     <p class="summary-note">수집된 공시만을 근거로 자동 생성된 요약입니다.</p>
   </section>
 
+  <section id="sector-themes-section" class="stack" aria-labelledby="sector-themes-title" hidden>
+    <div class="section-head">
+      <h2 id="sector-themes-title">주요 상승·하락 테마</h2>
+      <p class="muted">KRX 섹터·테마 지수 기준</p>
+    </div>
+    <div class="theme-cols">
+      <div class="theme-col">
+        <h3 class="theme-col-title up">상승 테마</h3>
+        <ol class="theme-list" id="themes-up"></ol>
+      </div>
+      <div class="theme-col">
+        <h3 class="theme-col-title down">하락 테마</h3>
+        <ol class="theme-list" id="themes-down"></ol>
+      </div>
+    </div>
+    <details class="theme-all">
+      <summary id="themes-all-label">전체 테마 등락률 보기</summary>
+      <ol class="bars" id="themes-all"></ol>
+    </details>
+  </section>
+
   <section id="themes-section" hidden>
-    <h2>오늘 움직인 테마</h2>
+    <h2>공시로 확인된 공통 재료</h2>
     <div class="themes" id="themes"></div>
   </section>
 

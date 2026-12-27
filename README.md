@@ -46,6 +46,16 @@ npm run summarize -- --dry-run                 # 보낼 내용만 확인 (호출
 | `DART_API_KEY` | 공시 수집 | https://opendart.fss.or.kr |
 | `ANTHROPIC_API_KEY` | AI 요약 | 내 컴퓨터에서는 `ant auth login`으로 대신 가능. GitHub Actions에는 키를 Secret으로 등록 |
 
+## 주요 상승·하락 테마 (`src/themes.js`)
+
+KRX가 공식 발표하는 섹터 지수(자동차, 반도체, 헬스케어 등 16개)와 테마 지수(2차전지, 바이오, 조선, AI 반도체, 방산 등 11개)의 그날 등락률로 순위를 매깁니다.
+
+- 많이 오른 5개, 많이 내린 5개를 보여 주고, 각각 구성종목 상승·하락 수와 가장 많이 오르거나 내린 종목 3개를 붙입니다.
+- 전체 27개 지수 등락률은 막대 그래프로 펼쳐 볼 수 있습니다.
+- 쓰는 지수 목록은 `src/config.js`의 `THEME_INDICES`에서 고칩니다. 고배당·ESG·리츠 같은 전략 지수와, 반도체처럼 비슷한 지수가 겹치는 경우는 일부러 뺐습니다.
+- 한계: KRX 테마 지수는 대부분 대형주 위주(TOP 10 등)라서, 소형주끼리 움직이는 테마는 잡히지 않습니다.
+- AI 요약은 이 등락률 숫자를 시장 총평에 쓸 수 있지만, 테마가 움직인 원인은 덧붙이지 않습니다.
+
 ## AI 요약 (`src/summarize.js`)
 
 수집이 끝나면 Claude(`claude-opus-5-5`)에 하루치 데이터를 한 번 보내 세 가지를 받습니다.
@@ -95,7 +105,8 @@ npm run summarize -- --dry-run                 # 보낼 내용만 확인 (호출
 {
   "date": "2026-12-24",
   "summary": null,        // AI 요약 단계에서 채울 자리 ("오늘의 한 줄")
-  "themes": [],           // AI 요약 단계에서 채울 자리 (테마 묶기)
+  "themes": [],           // AI 요약 단계에서 채울 자리 (공시로 확인된 종목 묶음)
+  "sectorThemes": { "up": [...], "down": [...], "all": [...] },  // KRX 섹터·테마 지수
   "market": { "kospi": { "index", "breadth", "investors" }, "kosdaq": { ... } },
   "categoryCounts": { "상한가": 2, "급등": 11, ... },
   "issues": [{

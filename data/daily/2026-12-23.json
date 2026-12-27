@@ -1,12 +1,416 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-27T12:51:28.511+09:00",
+  "generatedAt": "2026-12-27T12:58:17.657+09:00",
   "sources": {
     "prices": "KRX 정보데이터시스템",
     "disclosures": null
   },
   "summary": null,
   "themes": [],
+  "sectorThemes": {
+    "up": [
+      {
+        "name": "건설",
+        "index": "KRX 건설",
+        "kind": "섹터",
+        "close": 1271.11,
+        "rate": 3,
+        "breadth": {
+          "total": 16,
+          "up": 14,
+          "down": 2
+        },
+        "leaders": [
+          {
+            "code": "038500",
+            "name": "삼표시멘트",
+            "rate": 25.38
+          },
+          {
+            "code": "052690",
+            "name": "한전기술",
+            "rate": 10.24
+          },
+          {
+            "code": "000720",
+            "name": "현대건설",
+            "rate": 8.55
+          }
+        ]
+      },
+      {
+        "name": "유틸리티",
+        "index": "KRX 유틸리티",
+        "kind": "섹터",
+        "close": 811.35,
+        "rate": 2.7,
+        "breadth": {
+          "total": 6,
+          "up": 6,
+          "down": 0
+        },
+        "leaders": [
+          {
+            "code": "130660",
+            "name": "한전산업",
+            "rate": 5.33
+          },
+          {
+            "code": "015760",
+            "name": "한국전력",
+            "rate": 3.43
+          },
+          {
+            "code": "071320",
+            "name": "지역난방공사",
+            "rate": 2.53
+          }
+        ]
+      },
+      {
+        "name": "게임",
+        "index": "KRX 게임 TOP 10 지수",
+        "kind": "테마",
+        "close": 526.31,
+        "rate": 2.66,
+        "breadth": {
+          "total": 10,
+          "up": 9,
+          "down": 1
+        },
+        "leaders": [
+          {
+            "code": "462870",
+            "name": "시프트업",
+            "rate": 5.79
+          },
+          {
+            "code": "181710",
+            "name": "NHN",
+            "rate": 3.4
+          },
+          {
+            "code": "263750",
+            "name": "펄어비스",
+            "rate": 3
+          }
+        ]
+      },
+      {
+        "name": "보험",
+        "index": "KRX 보험",
+        "kind": "섹터",
+        "close": 3967.95,
+        "rate": 2.56,
+        "breadth": {
+          "total": 11,
+          "up": 11,
+          "down": 0
+        },
+        "leaders": [
+          {
+            "code": "000370",
+            "name": "한화손해보험",
+            "rate": 5.07
+          },
+          {
+            "code": "005830",
+            "name": "DB손해보험",
+            "rate": 3.64
+          },
+          {
+            "code": "085620",
+            "name": "미래에셋생명",
+            "rate": 3.39
+          }
+        ]
+      },
+      {
+        "name": "철강",
+        "index": "KRX 철강",
+        "kind": "섹터",
+        "close": 2319.65,
+        "rate": 2.52,
+        "breadth": {
+          "total": 11,
+          "up": 9,
+          "down": 2
+        },
+        "leaders": [
+          {
+            "code": "010130",
+            "name": "고려아연",
+            "rate": 9.18
+          },
+          {
+            "code": "009520",
+            "name": "포스코엠텍",
+            "rate": 3.11
+          },
+          {
+            "code": "016380",
+            "name": "KG스틸",
+            "rate": 2.76
+          }
+        ]
+      }
+    ],
+    "down": [
+      {
+        "name": "기술이전 바이오",
+        "index": "KRX 기술이전 바이오 지수",
+        "kind": "테마",
+        "close": 2556.89,
+        "rate": -1.51,
+        "breadth": {
+          "total": 15,
+          "up": 3,
+          "down": 12
+        },
+        "leaders": [
+          {
+            "code": "226950",
+            "name": "올릭스",
+            "rate": -5.42
+          },
+          {
+            "code": "039200",
+            "name": "오스코텍",
+            "rate": -4.39
+          },
+          {
+            "code": "397030",
+            "name": "에이프릴바이오",
+            "rate": -4.26
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "index": "KRX 반도체",
+        "kind": "섹터",
+        "close": 9345.6,
+        "rate": -0.72,
+        "breadth": {
+          "total": 21,
+          "up": 5,
+          "down": 16
+        },
+        "leaders": [
+          {
+            "code": "095340",
+            "name": "ISC",
+            "rate": -7.53
+          },
+          {
+            "code": "131290",
+            "name": "티에스이",
+            "rate": -5.39
+          },
+          {
+            "code": "084370",
+            "name": "유진테크",
+            "rate": -4.32
+          }
+        ]
+      },
+      {
+        "name": "AI 반도체",
+        "index": "KRX AI 반도체 지수",
+        "kind": "테마",
+        "close": 12831.69,
+        "rate": -0.28,
+        "breadth": {
+          "total": 20,
+          "up": 7,
+          "down": 13
+        },
+        "leaders": [
+          {
+            "code": "095340",
+            "name": "ISC",
+            "rate": -7.53
+          },
+          {
+            "code": "131290",
+            "name": "티에스이",
+            "rate": -5.39
+          },
+          {
+            "code": "009150",
+            "name": "삼성전기",
+            "rate": -1.48
+          }
+        ]
+      },
+      {
+        "name": "2차전지",
+        "index": "KRX 2차전지 TOP 10 지수",
+        "kind": "테마",
+        "close": 3132.48,
+        "rate": -0.23,
+        "breadth": {
+          "total": 10,
+          "up": 2,
+          "down": 8
+        },
+        "leaders": [
+          {
+            "code": "006400",
+            "name": "삼성SDI",
+            "rate": -2.15
+          },
+          {
+            "code": "066970",
+            "name": "엘앤에프",
+            "rate": -2.01
+          },
+          {
+            "code": "086520",
+            "name": "에코프로",
+            "rate": -1.82
+          }
+        ]
+      }
+    ],
+    "all": [
+      {
+        "name": "건설",
+        "kind": "섹터",
+        "rate": 3
+      },
+      {
+        "name": "유틸리티",
+        "kind": "섹터",
+        "rate": 2.7
+      },
+      {
+        "name": "게임",
+        "kind": "테마",
+        "rate": 2.66
+      },
+      {
+        "name": "보험",
+        "kind": "섹터",
+        "rate": 2.56
+      },
+      {
+        "name": "철강",
+        "kind": "섹터",
+        "rate": 2.52
+      },
+      {
+        "name": "필수소비재",
+        "kind": "섹터",
+        "rate": 2.25
+      },
+      {
+        "name": "경기소비재",
+        "kind": "섹터",
+        "rate": 2
+      },
+      {
+        "name": "은행",
+        "kind": "섹터",
+        "rate": 1.91
+      },
+      {
+        "name": "기계장비",
+        "kind": "섹터",
+        "rate": 1.45
+      },
+      {
+        "name": "K콘텐츠",
+        "kind": "섹터",
+        "rate": 1.41
+      },
+      {
+        "name": "운송",
+        "kind": "섹터",
+        "rate": 1.27
+      },
+      {
+        "name": "증권",
+        "kind": "섹터",
+        "rate": 1.25
+      },
+      {
+        "name": "조선",
+        "kind": "테마",
+        "rate": 1.24
+      },
+      {
+        "name": "방산",
+        "kind": "테마",
+        "rate": 1.19
+      },
+      {
+        "name": "방송통신",
+        "kind": "섹터",
+        "rate": 1.03
+      },
+      {
+        "name": "바이오",
+        "kind": "테마",
+        "rate": 0.98
+      },
+      {
+        "name": "에너지화학",
+        "kind": "섹터",
+        "rate": 0.84
+      },
+      {
+        "name": "자동차",
+        "kind": "섹터",
+        "rate": 0.81
+      },
+      {
+        "name": "인터넷",
+        "kind": "테마",
+        "rate": 0.62
+      },
+      {
+        "name": "소버린 AI",
+        "kind": "테마",
+        "rate": 0.45
+      },
+      {
+        "name": "AI 전력인프라",
+        "kind": "테마",
+        "rate": 0.44
+      },
+      {
+        "name": "헬스케어",
+        "kind": "섹터",
+        "rate": 0.27
+      },
+      {
+        "name": "전기차",
+        "kind": "테마",
+        "rate": 0.16
+      },
+      {
+        "name": "2차전지",
+        "kind": "테마",
+        "rate": -0.23
+      },
+      {
+        "name": "AI 반도체",
+        "kind": "테마",
+        "rate": -0.28
+      },
+      {
+        "name": "반도체",
+        "kind": "섹터",
+        "rate": -0.72
+      },
+      {
+        "name": "기술이전 바이오",
+        "kind": "테마",
+        "rate": -1.51
+      }
+    ]
+  },
   "market": {
     "kospi": {
       "name": "코스피",

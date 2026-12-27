@@ -80,6 +80,7 @@ function renderAll() {
   renderDateNav();
   renderMarket();
   renderSummary();
+  renderSectorThemes();
   renderFilters();
   renderRows();
   renderDisclosures();
@@ -150,6 +151,46 @@ function renderSummary() {
         .join('')}</div>
     </div>`,
     )
+    .join('');
+}
+
+function themeItem(t, dir) {
+  const b = t.breadth;
+  const meta = b ? `구성종목 ${b.total}개 중 상승 ${b.up} · 하락 ${b.down}` : '';
+  const leaders = (t.leaders ?? [])
+    .map((l) => `<span class="tag ${dir}">${esc(l.name)} ${signed(l.rate)}%</span>`)
+    .join('');
+  return `<li>
+    <div class="theme-row">
+      <span class="theme-name">${esc(t.name)}<span class="kind" title="${esc(t.index)}">${esc(t.kind)}</span></span>
+      <span class="theme-rate ${dir}">${signed(t.rate)}%</span>
+    </div>
+    ${meta ? `<div class="theme-meta">${meta}</div>` : ''}
+    ${leaders ? `<div class="tags" aria-label="${dir === 'up' ? '많이 오른' : '많이 내린'} 종목">${leaders}</div>` : ''}
+  </li>`;
+}
+
+function renderSectorThemes() {
+  const st = state.report.sectorThemes;
+  $('sector-themes-section').hidden = !st;
+  if (!st) return;
+  const list = (items, dir, emptyText) => (items.length ? items.map((t) => themeItem(t, dir)).join('') : `<li><p class="note">${emptyText}</p></li>`);
+  $('themes-up').innerHTML = list(st.up, 'up', '오늘 오른 테마가 없습니다.');
+  $('themes-down').innerHTML = list(st.down, 'down', '오늘 내린 테마가 없습니다.');
+
+  const all = st.all ?? [];
+  const max = Math.max(...all.map((t) => Math.abs(t.rate)), 0.01);
+  $('themes-all-label').textContent = `전체 ${all.length}개 테마 등락률 보기`;
+  $('themes-all').innerHTML = all
+    .map((t) => {
+      const w = ((Math.abs(t.rate) / max) * 50).toFixed(1);
+      const dir = dirClass(t.rate);
+      return `<li>
+        <span>${esc(t.name)}<span class="kind">${esc(t.kind)}</span></span>
+        <span class="track" aria-hidden="true">${dir ? `<span class="fill ${dir}" style="width:${w}%"></span>` : ''}</span>
+        <span class="v ${dir}">${signed(t.rate)}%</span>
+      </li>`;
+    })
     .join('');
 }
 

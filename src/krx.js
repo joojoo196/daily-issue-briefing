@@ -105,6 +105,38 @@ export async function fetchIndex(market, date) {
   };
 }
 
+/** Every index in one KRX index list (e.g. '01' KRX, '04' 테마) for one day. */
+export async function fetchIndexGroup(group, date) {
+  const rows = await krx({
+    bld: 'dbms/MDC/STAT/standard/MDCSTAT00101',
+    idxIndMidclssCd: group,
+    trdDd: date,
+    share: '2',
+    money: '3',
+    csvxls_isNo: 'false',
+  });
+  return rows.map((r) => {
+    const sign = r.FLUC_TP_CD === '2' ? -1 : 1;
+    return { name: r.IDX_NM.trim(), close: num(r.CLSPRC_IDX), rate: num(r.FLUC_RT) === null ? null : sign * Math.abs(num(r.FLUC_RT)) };
+  });
+}
+
+/** Constituents of one index with their change that day. */
+export async function fetchIndexConstituents([fullCode, shortCode], date) {
+  const rows = await krx({
+    bld: 'dbms/MDC/STAT/standard/MDCSTAT00601',
+    indIdx: fullCode,
+    indIdx2: shortCode,
+    trdDd: date,
+    money: '3',
+    csvxls_isNo: 'false',
+  });
+  return rows.map((r) => {
+    const sign = r.FLUC_TP_CD === '2' ? -1 : 1;
+    return { code: r.ISU_SRT_CD, name: r.ISU_ABBRV, rate: num(r.FLUC_RT) === null ? null : sign * Math.abs(num(r.FLUC_RT)) };
+  });
+}
+
 /** Market-wide net buying by investor type (원). */
 export async function fetchInvestorTotals(marketId, date) {
   const rows = await krx({

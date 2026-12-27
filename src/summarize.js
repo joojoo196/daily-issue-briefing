@@ -29,7 +29,7 @@ const OutputSchema = z.object({
 
 const SYSTEM = `당신은 한국 주식시장 일일 브리핑의 편집자입니다. 장 마감 뒤 이슈 종목 데이터를 받아 세 가지를 씁니다.
 
-1. summary: 오늘 코스피·코스닥 흐름을 2~3문장으로. 지수 등락, 투자자별 순매수, 눈에 띄는 공시를 엮습니다.
+1. summary: 오늘 코스피·코스닥 흐름을 2~3문장으로. 지수 등락, 투자자별 순매수, krxThemeIndices(KRX 섹터·테마 지수 등락률), 눈에 띄는 공시를 엮습니다. 테마 지수는 등락률 숫자만 쓰고 원인은 덧붙이지 않습니다.
 2. themes: 공시로 같은 원인이 확인되는 종목 2개 이상의 묶음. 최대 5개. 회사 이름이나 업종에 대한 추측만으로 묶지 마세요. 확인되는 묶음이 없으면 빈 배열.
 3. stocks: 입력된 모든 종목에 대해 code와 reason. reason은 왜 움직였는지 1~2문장.
 
@@ -60,6 +60,10 @@ export function buildInput(report) {
     date: report.date,
     sources: report.sources,
     market: { kospi: mk(m.kospi), kosdaq: mk(m.kosdaq) },
+    krxThemeIndices: report.sectorThemes && {
+      up: report.sectorThemes.up.map((t) => ({ name: t.name, rate: t.rate })),
+      down: report.sectorThemes.down.map((t) => ({ name: t.name, rate: t.rate })),
+    },
     issues: report.issues.map((i) => ({
       code: i.code,
       name: i.name,
