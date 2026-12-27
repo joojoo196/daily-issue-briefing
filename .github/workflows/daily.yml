@@ -1,0 +1,48 @@
+name: daily-issue-batch
+
+on:
+  schedule:
+    # Weekdays 16:30 and 18:30 KST (07:30 / 09:30 UTC). Holidays exit without writing.
+    - cron: '30 7 * * 1-5'
+    - cron: '30 9 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Trading day (YYYYMMDD), empty = today'
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  batch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Past KRX snapshots never change, so keep them between runs.
+      - uses: actions/cache@v4
+        with:
+          path: data/cache
+          key: krx-cache-${{ github.run_id }}
+          restore-keys: krx-cache-
+
+      - name: Run batch
+        env:
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node src/index.js ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
+
+      - name: Commit results
+        run: |
+          git config user.name "issue-batch"
+          git config user.email "issue-batch@users.noreply.github.com"
+          git add data/daily data/latest.json data/index.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "data: $(date -u +%F) batch"
+          git push

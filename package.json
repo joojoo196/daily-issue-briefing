@@ -1,0 +1,20 @@
+{
+  "name": "daily-issue-batch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "코스피·코스닥 일일 이슈 종목 수집 배치",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "batch": "node --env-file-if-exists=.env src/index.js",
+    "batch:backfill": "node --env-file-if-exists=.env src/index.js --lookback 250",
+    "summarize": "node --env-file-if-exists=.env src/summarize-cli.js",
+    "serve": "node scripts/serve.js 8080"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "zod": "^4.6.7"
+  }
+}

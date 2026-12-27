@@ -1,0 +1,1765 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-27T12:51:28.511+09:00",
+  "sources": {
+    "prices": "KRX 정보데이터시스템",
+    "disclosures": null
+  },
+  "summary": null,
+  "themes": [],
+  "market": {
+    "kospi": {
+      "name": "코스피",
+      "index": {
+        "close": 5223.44,
+        "change": 50.03,
+        "rate": 0.97
+      },
+      "breadth": {
+        "up": 682,
+        "down": 190,
+        "flat": 62
+      },
+      "investors": {
+        "foreign": 29311656173,
+        "institution": 956144587709,
+        "individual": -1004378217370,
+        "otherCorp": 27616244037
+      }
+    },
+    "kosdaq": {
+      "name": "코스닥",
+      "index": {
+        "close": 740.53,
+        "change": -3.74,
+        "rate": -0.5
+      },
+      "breadth": {
+        "up": 788,
+        "down": 866,
+        "flat": 186
+      },
+      "investors": {
+        "foreign": -90384044310,
+        "institution": -31973314098,
+        "individual": 104201958548,
+        "otherCorp": 16680446306
+      }
+    }
+  },
+  "categoryCounts": {
+    "상한가": 6,
+    "하한가": 1,
+    "급등": 15,
+    "급락": 6,
+    "거래량 폭발": 22,
+    "거래대금 상위": 17,
+    "신고가": 0,
+    "신저가": 0,
+    "공시": 0,
+    "수급": 19,
+    "신규상장": 1
+  },
+  "issues": [
+    {
+      "code": "199480",
+      "name": "뱅크웨어글로벌",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 4150,
+      "change": 955,
+      "changeRate": 29.89,
+      "volume": 719887,
+      "tradingValue": 2949519247,
+      "marketCap": 42315840200,
+      "volumeRatio": 31.2,
+      "return5d": 26.9,
+      "categories": [
+        "상한가"
+      ],
+      "labels": [
+        "상한가"
+      ],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 59.7
+    },
+    {
+      "code": "069920",
+      "name": "엑시온그룹",
+      "market": "코스닥",
+      "division": "투자주의환기종목(소속부없음)",
+      "close": 1073,
+      "change": 247,
+      "changeRate": 29.9,
+      "volume": 3187655,
+      "tradingValue": 3257295125,
+      "marketCap": 25879920914,
+      "volumeRatio": 15.6,
+      "return5d": 0.8,
+      "categories": [
+        "상한가",
+        "거래량 폭발"
+      ],
+      "labels": [
+        "상한가"
+      ],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 55.8
+    },
+    {
+      "code": "393890",
+      "name": "더블유씨피",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 4300,
+      "change": -1820,
+      "changeRate": -29.74,
+      "volume": 2841393,
+      "tradingValue": 13062335466,
+      "marketCap": 147458644400,
+      "volumeRatio": 13.6,
+      "return5d": -39.5,
+      "categories": [
+        "하한가",
+        "거래량 폭발"
+      ],
+      "labels": [
+        "하한가"
+      ],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 54.8
+    },
+    {
+      "code": "038500",
+      "name": "삼표시멘트",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 7360,
+      "change": 1490,
+      "changeRate": 25.38,
+      "volume": 20853005,
+      "tradingValue": 146312054425,
+      "marketCap": 794264012160,
+      "volumeRatio": 19.6,
+      "return5d": 28.4,
+      "categories": [
+        "급등",
+        "거래량 폭발",
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매도 4위"
+      ],
+      "flows": {
+        "foreign": -8626874915
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 53.1,
+      "valueRank": 9
+    },
+    {
+      "code": "229640",
+      "name": "LS에코에너지",
+      "market": "코스피",
+      "division": "",
+      "close": 51400,
+      "change": 11800,
+      "changeRate": 29.8,
+      "volume": 1376417,
+      "tradingValue": 67323138775,
+      "marketCap": 1574118780600,
+      "volumeRatio": 9.8,
+      "return5d": 25.7,
+      "categories": [
+        "상한가",
+        "거래량 폭발"
+      ],
+      "labels": [
+        "상한가"
+      ],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 53
+    },
+    {
+      "code": "047400",
+      "name": "유니온머티리얼",
+      "market": "코스피",
+      "division": "",
+      "close": 4225,
+      "change": 975,
+      "changeRate": 30,
+      "volume": 327839,
+      "tradingValue": 1377920880,
+      "marketCap": 35490000000,
+      "volumeRatio": 4.1,
+      "return5d": 58.5,
+      "categories": [
+        "상한가"
+      ],
+      "labels": [
+        "상한가"
+      ],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 48.1
+    },
+    {
+      "code": "480200",
+      "name": "인터엑스",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 11770,
+      "change": 2710,
+      "changeRate": 29.91,
+      "volume": 19430951,
+      "tradingValue": 210876225640,
+      "marketCap": 164294511040,
+      "volumeRatio": 0.6,
+      "return5d": null,
+      "categories": [
+        "상한가",
+        "거래대금 상위"
+      ],
+      "labels": [
+        "상한가"
+      ],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 47.9,
+      "valueRank": 6
+    },
+    {
+      "code": "491000",
+      "name": "리브스메드",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 30550,
+      "change": -10600,
+      "changeRate": -25.76,
+      "volume": 2866539,
+      "tradingValue": 87338198150,
+      "marketCap": 771548529050,
+      "volumeRatio": 6.1,
+      "return5d": -29.4,
+      "categories": [
+        "급락",
+        "거래량 폭발",
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "기관 순매도 7위"
+      ],
+      "flows": {
+        "institution": -4346087850
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 44.7,
+      "valueRank": 13
+    },
+    {
+      "code": "377030",
+      "name": "비트맥스",
+      "market": "코스닥",
+      "division": "관리종목(소속부없음)",
+      "close": 1578,
+      "change": 364,
+      "changeRate": 29.98,
+      "volume": 108057,
+      "tradingValue": 170503390,
+      "marketCap": 22552305756,
+      "volumeRatio": 1.8,
+      "return5d": 50.3,
+      "categories": [
+        "상한가"
+      ],
+      "labels": [
+        "상한가"
+      ],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 43.4
+    },
+    {
+      "code": "000910",
+      "name": "유니온",
+      "market": "코스피",
+      "division": "",
+      "close": 3440,
+      "change": 645,
+      "changeRate": 23.08,
+      "volume": 5838863,
+      "tradingValue": 20093494678,
+      "marketCap": 53703969360,
+      "volumeRatio": 40.7,
+      "return5d": 41.9,
+      "categories": [
+        "급등",
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 43.1
+    },
+    {
+      "code": "004560",
+      "name": "현대비앤지스틸",
+      "market": "코스피",
+      "division": "",
+      "close": 13390,
+      "change": 2040,
+      "changeRate": 17.97,
+      "volume": 1513946,
+      "tradingValue": 19981422780,
+      "marketCap": 201905279290,
+      "volumeRatio": 54.5,
+      "return5d": 24.3,
+      "categories": [
+        "급등",
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 38
+    },
+    {
+      "code": "0015G0",
+      "name": "그린광학",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 12970,
+      "change": 1820,
+      "changeRate": 16.32,
+      "volume": 2269536,
+      "tradingValue": 29750932460,
+      "marketCap": 151781956770,
+      "volumeRatio": 67.2,
+      "return5d": 25.2,
+      "categories": [
+        "급등",
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 36.3
+    },
+    {
+      "code": "011230",
+      "name": "삼화전자",
+      "market": "코스피",
+      "division": "",
+      "close": 2165,
+      "change": 257,
+      "changeRate": 13.47,
+      "volume": 4321521,
+      "tradingValue": 9949711195,
+      "marketCap": 41493924525,
+      "volumeRatio": 63.1,
+      "return5d": 16.1,
+      "categories": [
+        "급등",
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 33.5
+    },
+    {
+      "code": "048430",
+      "name": "유라테크",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 5830,
+      "change": 680,
+      "changeRate": 13.2,
+      "volume": 1925397,
+      "tradingValue": 11579556925,
+      "marketCap": 67161600000,
+      "volumeRatio": 122.2,
+      "return5d": 18.5,
+      "categories": [
+        "급등",
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 33.2
+    },
+    {
+      "code": "127120",
+      "name": "제이에스링크",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 27500,
+      "change": 5450,
+      "changeRate": 24.72,
+      "volume": 1565768,
+      "tradingValue": 41876175925,
+      "marketCap": 1030673710000,
+      "volumeRatio": 4.2,
+      "return5d": 23.3,
+      "categories": [
+        "급등"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 33
+    },
+    {
+      "code": "114190",
+      "name": "강원에너지",
+      "market": "코스닥",
+      "division": "중견기업부",
+      "close": 8010,
+      "change": 970,
+      "changeRate": 13.78,
+      "volume": 1985785,
+      "tradingValue": 15947541965,
+      "marketCap": 209245534380,
+      "volumeRatio": 26.2,
+      "return5d": 12,
+      "categories": [
+        "급등",
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 32.6
+    },
+    {
+      "code": "0159M0",
+      "name": "엠디에스코리아",
+      "market": "코스닥",
+      "division": "중견기업부",
+      "close": 14700,
+      "change": 3200,
+      "changeRate": 27.83,
+      "volume": 43864760,
+      "tradingValue": 859321342925,
+      "marketCap": 104223000000,
+      "volumeRatio": null,
+      "return5d": null,
+      "categories": [
+        "신규상장",
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "신규상장",
+        "외국인 순매도 9위",
+        "기관 순매도 1위"
+      ],
+      "flows": {
+        "foreign": -5449449960,
+        "institution": -25711450920
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 29,
+      "valueRank": 2
+    },
+    {
+      "code": "285490",
+      "name": "노바텍",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 14120,
+      "change": 1210,
+      "changeRate": 9.37,
+      "volume": 1012701,
+      "tradingValue": 14474997830,
+      "marketCap": 149330733720,
+      "volumeRatio": 25.1,
+      "return5d": 20.3,
+      "categories": [
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 28
+    },
+    {
+      "code": "0091L0",
+      "name": "엔키화이트햇",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 96700,
+      "change": 11300,
+      "changeRate": 13.23,
+      "volume": 9909539,
+      "tradingValue": 917861527300,
+      "marketCap": 1024866633800,
+      "volumeRatio": 0.8,
+      "return5d": 49.5,
+      "categories": [
+        "급등",
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매수 1위",
+        "기관 순매수 1위"
+      ],
+      "flows": {
+        "foreign": 14372670700,
+        "institution": 14836331600
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 27.7,
+      "valueRank": 1
+    },
+    {
+      "code": "046120",
+      "name": "오르비텍",
+      "market": "코스닥",
+      "division": "중견기업부",
+      "close": 4900,
+      "change": 575,
+      "changeRate": 13.29,
+      "volume": 8609412,
+      "tradingValue": 44737380958,
+      "marketCap": 165891621700,
+      "volumeRatio": 10.5,
+      "return5d": 34.6,
+      "categories": [
+        "급등",
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 26.9
+    },
+    {
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "market": "코스피",
+      "division": "",
+      "close": 55900,
+      "change": 4000,
+      "changeRate": 7.71,
+      "volume": 6352600,
+      "tradingValue": 355912663650,
+      "marketCap": 35807368061400,
+      "volumeRatio": 2.7,
+      "return5d": 15.7,
+      "categories": [
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매수 3위",
+        "기관 순매수 3위"
+      ],
+      "flows": {
+        "foreign": 28772644950,
+        "institution": 51177390500
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 25.9,
+      "valueRank": 5
+    },
+    {
+      "code": "356680",
+      "name": "엑스게이트",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 29450,
+      "change": -4550,
+      "changeRate": -13.38,
+      "volume": 6319338,
+      "tradingValue": 193339430725,
+      "marketCap": 840605839400,
+      "volumeRatio": 1.1,
+      "return5d": 7.1,
+      "categories": [
+        "급락",
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매도 1위",
+        "기관 순매수 2위"
+      ],
+      "flows": {
+        "foreign": -28806672225,
+        "institution": 10201855850
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 25.4,
+      "valueRank": 7
+    },
+    {
+      "code": "017890",
+      "name": "한국알콜",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 17240,
+      "change": 1100,
+      "changeRate": 6.82,
+      "volume": 666418,
+      "tradingValue": 11483908895,
+      "marketCap": 356411243440,
+      "volumeRatio": 11,
+      "return5d": 15.5,
+      "categories": [
+        "거래량 폭발",
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매수 10위"
+      ],
+      "flows": {
+        "foreign": 3892755855
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 24.7
+    },
+    {
+      "code": "013580",
+      "name": "계룡건설",
+      "market": "코스피",
+      "division": "",
+      "close": 29800,
+      "change": 2950,
+      "changeRate": 10.99,
+      "volume": 1017928,
+      "tradingValue": 30319834800,
+      "marketCap": 265760780600,
+      "volumeRatio": 9.7,
+      "return5d": 12.9,
+      "categories": [
+        "급등",
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 24.1
+    },
+    {
+      "code": "004980",
+      "name": "성신양회",
+      "market": "코스피",
+      "division": "",
+      "close": 7500,
+      "change": 490,
+      "changeRate": 6.99,
+      "volume": 488187,
+      "tradingValue": 3654753650,
+      "marketCap": 183870547500,
+      "volumeRatio": 17.8,
+      "return5d": 8.7,
+      "categories": [
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 23.6
+    },
+    {
+      "code": "001080",
+      "name": "MH머트리얼즈",
+      "market": "코스피",
+      "division": "",
+      "close": 6170,
+      "change": 650,
+      "changeRate": 11.78,
+      "volume": 734829,
+      "tradingValue": 4074942345,
+      "marketCap": 216659303200,
+      "volumeRatio": 7.5,
+      "return5d": 21.5,
+      "categories": [
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 23.4
+    },
+    {
+      "code": "010640",
+      "name": "진양폴리",
+      "market": "코스피",
+      "division": "",
+      "close": 5150,
+      "change": -1140,
+      "changeRate": -18.12,
+      "volume": 1010344,
+      "tradingValue": 5505169495,
+      "marketCap": 86005000000,
+      "volumeRatio": 2.4,
+      "return5d": 3.9,
+      "categories": [
+        "급락"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 23.2
+    },
+    {
+      "code": "051630",
+      "name": "진양화학",
+      "market": "코스피",
+      "division": "",
+      "close": 6860,
+      "change": -1620,
+      "changeRate": -19.1,
+      "volume": 1700883,
+      "tradingValue": 12145201505,
+      "marketCap": 145432000000,
+      "volumeRatio": 1.9,
+      "return5d": -7.3,
+      "categories": [
+        "급락"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 22.8
+    },
+    {
+      "code": "000720",
+      "name": "현대건설",
+      "market": "코스피",
+      "division": "",
+      "close": 91400,
+      "change": 7200,
+      "changeRate": 8.55,
+      "volume": 953652,
+      "tradingValue": 86246030700,
+      "marketCap": 10177916921000,
+      "volumeRatio": 2.6,
+      "return5d": 21.2,
+      "categories": [
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매도 7위",
+        "기관 순매수 5위"
+      ],
+      "flows": {
+        "foreign": -14344973400,
+        "institution": 33348130500
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 21.6,
+      "valueRank": 15
+    },
+    {
+      "code": "081150",
+      "name": "티플랙스",
+      "market": "코스닥",
+      "division": "중견기업부",
+      "close": 2530,
+      "change": 100,
+      "changeRate": 4.12,
+      "volume": 2866139,
+      "tradingValue": 7434495355,
+      "marketCap": 61399057060,
+      "volumeRatio": 18.4,
+      "return5d": 13.2,
+      "categories": [
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 20.9
+    },
+    {
+      "code": "211270",
+      "name": "AP위성",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 14060,
+      "change": 530,
+      "changeRate": 3.92,
+      "volume": 10038037,
+      "tradingValue": 144738836065,
+      "marketCap": 212057194240,
+      "volumeRatio": 6.6,
+      "return5d": 37,
+      "categories": [
+        "거래량 폭발",
+        "거래대금 상위"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 20.8,
+      "valueRank": 10
+    },
+    {
+      "code": "456010",
+      "name": "아이씨티케이",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 34900,
+      "change": -4650,
+      "changeRate": -11.76,
+      "volume": 2542262,
+      "tradingValue": 88879783000,
+      "marketCap": 518281368100,
+      "volumeRatio": 1,
+      "return5d": 9.6,
+      "categories": [
+        "급락",
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매도 2위",
+        "기관 순매수 4위"
+      ],
+      "flows": {
+        "foreign": -16118073150,
+        "institution": 6967397925
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 20.8,
+      "valueRank": 12
+    },
+    {
+      "code": "475960",
+      "name": "토모큐브",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 42950,
+      "change": 3300,
+      "changeRate": 8.32,
+      "volume": 357221,
+      "tradingValue": 15282382475,
+      "marketCap": 578801673300,
+      "volumeRatio": 4,
+      "return5d": 45.6,
+      "categories": [
+        "수급"
+      ],
+      "labels": [
+        "기관 순매수 7위"
+      ],
+      "flows": {
+        "institution": 3993542000
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 20.3
+    },
+    {
+      "code": "010130",
+      "name": "고려아연",
+      "market": "코스피",
+      "division": "",
+      "close": 1070000,
+      "change": 90000,
+      "changeRate": 9.18,
+      "volume": 57798,
+      "tradingValue": 61380428000,
+      "marketCap": 22334076830000,
+      "volumeRatio": 3.2,
+      "return5d": 10.8,
+      "categories": [
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매도 4위",
+        "기관 순매수 9위"
+      ],
+      "flows": {
+        "foreign": -16590472000,
+        "institution": 22400427500
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 19.9
+    },
+    {
+      "code": "042510",
+      "name": "라온시큐어",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 28100,
+      "change": 2850,
+      "changeRate": 11.29,
+      "volume": 2905862,
+      "tradingValue": 77639166575,
+      "marketCap": 312073766800,
+      "volumeRatio": 1.2,
+      "return5d": 16.4,
+      "categories": [
+        "급등",
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매수 3위"
+      ],
+      "flows": {
+        "foreign": 9399319225
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 19.8,
+      "valueRank": 15
+    },
+    {
+      "code": "140410",
+      "name": "메지온",
+      "market": "코스닥",
+      "division": "투자주의환기종목(소속부없음)",
+      "close": 73500,
+      "change": 7000,
+      "changeRate": 10.53,
+      "volume": 396638,
+      "tradingValue": 28340442700,
+      "marketCap": 2270218755000,
+      "volumeRatio": 2.2,
+      "return5d": 21.9,
+      "categories": [
+        "급등",
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매수 6위"
+      ],
+      "flows": {
+        "foreign": 6807856300
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 19.1
+    },
+    {
+      "code": "003780",
+      "name": "진양산업",
+      "market": "코스피",
+      "division": "",
+      "close": 8170,
+      "change": -1340,
+      "changeRate": -14.09,
+      "volume": 811031,
+      "tradingValue": 6935732475,
+      "marketCap": 106210000000,
+      "volumeRatio": 1.9,
+      "return5d": -0.2,
+      "categories": [
+        "급락"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 17.8
+    },
+    {
+      "code": "052690",
+      "name": "한전기술",
+      "market": "코스피",
+      "division": "",
+      "close": 84000,
+      "change": 7800,
+      "changeRate": 10.24,
+      "volume": 690694,
+      "tradingValue": 58295927350,
+      "marketCap": 3210480000000,
+      "volumeRatio": 3.7,
+      "return5d": 7.1,
+      "categories": [
+        "급등"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 17.8
+    },
+    {
+      "code": "083650",
+      "name": "비에이치아이",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 46950,
+      "change": 2550,
+      "changeRate": 5.74,
+      "volume": 1017421,
+      "tradingValue": 48765726375,
+      "marketCap": 1452838406250,
+      "volumeRatio": 3.9,
+      "return5d": 23.4,
+      "categories": [
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매도 8위",
+        "기관 순매수 6위"
+      ],
+      "flows": {
+        "foreign": -5547768700,
+        "institution": 5441413450
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 17.6
+    },
+    {
+      "code": "340450",
+      "name": "지씨지놈",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 14190,
+      "change": -1570,
+      "changeRate": -9.96,
+      "volume": 4179346,
+      "tradingValue": 58848410220,
+      "marketCap": 335604752670,
+      "volumeRatio": 2.7,
+      "return5d": 21.7,
+      "categories": [
+        "거래대금 상위"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 17.2,
+      "valueRank": 19
+    },
+    {
+      "code": "388050",
+      "name": "지투파워",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 8730,
+      "change": 410,
+      "changeRate": 4.93,
+      "volume": 5047852,
+      "tradingValue": 46504549670,
+      "marketCap": 163333385010,
+      "volumeRatio": 8.3,
+      "return5d": 10.5,
+      "categories": [
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 17.1
+    },
+    {
+      "code": "0120G0",
+      "name": "삼양바이오팜",
+      "market": "코스피",
+      "division": "",
+      "close": 61100,
+      "change": 3600,
+      "changeRate": 6.26,
+      "volume": 252156,
+      "tradingValue": 15468361000,
+      "marketCap": 454331657000,
+      "volumeRatio": 6.3,
+      "return5d": 22,
+      "categories": [
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 16.9
+    },
+    {
+      "code": "093370",
+      "name": "후성",
+      "market": "코스피",
+      "division": "",
+      "close": 8480,
+      "change": -580,
+      "changeRate": -6.4,
+      "volume": 3592220,
+      "tradingValue": 30911752190,
+      "marketCap": 910761887680,
+      "volumeRatio": 3,
+      "return5d": -11.4,
+      "categories": [
+        "수급"
+      ],
+      "labels": [
+        "기관 순매도 8위"
+      ],
+      "flows": {
+        "institution": -6752191650
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 16.7
+    },
+    {
+      "code": "053800",
+      "name": "안랩",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 355000,
+      "change": 12500,
+      "changeRate": 3.65,
+      "volume": 676344,
+      "tradingValue": 235391242250,
+      "marketCap": 3949909630000,
+      "volumeRatio": 0.6,
+      "return5d": 44.9,
+      "categories": [
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매도 3위",
+        "기관 순매수 3위"
+      ],
+      "flows": {
+        "foreign": -11112046000,
+        "institution": 7876153000
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 16.6,
+      "valueRank": 4
+    },
+    {
+      "code": "267320",
+      "name": "나인테크",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 2175,
+      "change": 120,
+      "changeRate": 5.84,
+      "volume": 1662192,
+      "tradingValue": 3674172350,
+      "marketCap": 124878266625,
+      "volumeRatio": 6.2,
+      "return5d": 3.8,
+      "categories": [
+        "거래량 폭발"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 16.4
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "market": "코스피",
+      "division": "",
+      "close": 180800,
+      "change": 1900,
+      "changeRate": 1.06,
+      "volume": 16117509,
+      "tradingValue": 2928991852100,
+      "marketCap": 1057007172326400,
+      "volumeRatio": 0.9,
+      "return5d": 3.9,
+      "categories": [
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매수 1위",
+        "기관 순매수 1위"
+      ],
+      "flows": {
+        "foreign": 174293043500,
+        "institution": 242056365100
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 15.6,
+      "valueRank": 1
+    },
+    {
+      "code": "005935",
+      "name": "삼성전자우",
+      "market": "코스피",
+      "division": "",
+      "close": 154800,
+      "change": -200,
+      "changeRate": -0.13,
+      "volume": 5795071,
+      "tradingValue": 895966961250,
+      "marketCap": 124207062224400,
+      "volumeRatio": 1.4,
+      "return5d": 5.2,
+      "categories": [
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매도 1위",
+        "기관 순매수 10위"
+      ],
+      "flows": {
+        "foreign": -182658859600,
+        "institution": 21019156700
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 15.6,
+      "valueRank": 3
+    },
+    {
+      "code": "047050",
+      "name": "포스코인터내셔널",
+      "market": "코스피",
+      "division": "",
+      "close": 54700,
+      "change": 5450,
+      "changeRate": 11.07,
+      "volume": 1187964,
+      "tradingValue": 63551584800,
+      "marketCap": 9622976503600,
+      "volumeRatio": 2.1,
+      "return5d": 13.6,
+      "categories": [
+        "급등"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 15.4
+    },
+    {
+      "code": "005380",
+      "name": "현대차",
+      "market": "코스피",
+      "division": "",
+      "close": 316500,
+      "change": 500,
+      "changeRate": 0.16,
+      "volume": 1078047,
+      "tradingValue": 341665990250,
+      "marketCap": 64397144718000,
+      "volumeRatio": 1.7,
+      "return5d": 19,
+      "categories": [
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "외국인 순매도 5위",
+        "기관 순매수 8위"
+      ],
+      "flows": {
+        "foreign": -14684362250,
+        "institution": 23818050250
+      },
+      "disclosures": [],
+      "reason": null,
+      "score": 15.2,
+      "valueRank": 6
+    },
+    {
+      "code": "0012G0",
+      "name": "다비오",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 17730,
+      "change": 900,
+      "changeRate": 5.35,
+      "volume": 13896159,
+      "tradingValue": 251954681745,
+      "marketCap": 148950988830,
+      "volumeRatio": 0.4,
+      "return5d": null,
+      "categories": [
+        "거래대금 상위"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [],
+      "reason": null,
+      "score": 14.8,
+      "valueRank": 3
+    }
+  ],
+  "topDisclosures": [],
+  "flowTops": {
+    "kospi": {
+      "foreign": {
+        "buy": [
+          {
+            "code": "005930",
+            "name": "삼성전자",
+            "net": 174293043500
+          },
+          {
+            "code": "000660",
+            "name": "SK하이닉스",
+            "net": 106182831500
+          },
+          {
+            "code": "034020",
+            "name": "두산에너빌리티",
+            "net": 28772644950
+          },
+          {
+            "code": "064400",
+            "name": "LG씨엔에스",
+            "net": 14771452250
+          },
+          {
+            "code": "068270",
+            "name": "셀트리온",
+            "net": 14574153000
+          },
+          {
+            "code": "017670",
+            "name": "SK텔레콤",
+            "net": 11848145450
+          },
+          {
+            "code": "316140",
+            "name": "우리금융지주",
+            "net": 9872859600
+          },
+          {
+            "code": "033780",
+            "name": "KT&G",
+            "net": 8356409150
+          },
+          {
+            "code": "003490",
+            "name": "대한항공",
+            "net": 8098509775
+          },
+          {
+            "code": "088980",
+            "name": "맥쿼리인프라",
+            "net": 7296957795
+          }
+        ],
+        "sell": [
+          {
+            "code": "005935",
+            "name": "삼성전자우",
+            "net": -182658859600
+          },
+          {
+            "code": "028260",
+            "name": "삼성물산",
+            "net": -37261830250
+          },
+          {
+            "code": "009150",
+            "name": "삼성전기",
+            "net": -30542108500
+          },
+          {
+            "code": "010130",
+            "name": "고려아연",
+            "net": -16590472000
+          },
+          {
+            "code": "005380",
+            "name": "현대차",
+            "net": -14684362250
+          },
+          {
+            "code": "032830",
+            "name": "삼성생명",
+            "net": -14557820000
+          },
+          {
+            "code": "000720",
+            "name": "현대건설",
+            "net": -14344973400
+          },
+          {
+            "code": "402340",
+            "name": "SK스퀘어",
+            "net": -13224537500
+          },
+          {
+            "code": "000270",
+            "name": "기아",
+            "net": -11702557400
+          },
+          {
+            "code": "000150",
+            "name": "두산",
+            "net": -11585264500
+          }
+        ]
+      },
+      "institution": {
+        "buy": [
+          {
+            "code": "005930",
+            "name": "삼성전자",
+            "net": 242056365100
+          },
+          {
+            "code": "000660",
+            "name": "SK하이닉스",
+            "net": 172957490000
+          },
+          {
+            "code": "034020",
+            "name": "두산에너빌리티",
+            "net": 51177390500
+          },
+          {
+            "code": "028260",
+            "name": "삼성물산",
+            "net": 33485568750
+          },
+          {
+            "code": "000720",
+            "name": "현대건설",
+            "net": 33348130500
+          },
+          {
+            "code": "032830",
+            "name": "삼성생명",
+            "net": 27727002500
+          },
+          {
+            "code": "000270",
+            "name": "기아",
+            "net": 26852875550
+          },
+          {
+            "code": "005380",
+            "name": "현대차",
+            "net": 23818050250
+          },
+          {
+            "code": "010130",
+            "name": "고려아연",
+            "net": 22400427500
+          },
+          {
+            "code": "005935",
+            "name": "삼성전자우",
+            "net": 21019156700
+          }
+        ],
+        "sell": [
+          {
+            "code": "006400",
+            "name": "삼성SDI",
+            "net": -70164354000
+          },
+          {
+            "code": "009150",
+            "name": "삼성전기",
+            "net": -34840429500
+          },
+          {
+            "code": "028050",
+            "name": "삼성E&A",
+            "net": -14077006400
+          },
+          {
+            "code": "003490",
+            "name": "대한항공",
+            "net": -13635798000
+          },
+          {
+            "code": "003670",
+            "name": "포스코퓨처엠",
+            "net": -8007827800
+          },
+          {
+            "code": "128940",
+            "name": "한미약품",
+            "net": -7795829500
+          },
+          {
+            "code": "005490",
+            "name": "POSCO홀딩스",
+            "net": -7187523250
+          },
+          {
+            "code": "093370",
+            "name": "후성",
+            "net": -6752191650
+          },
+          {
+            "code": "017670",
+            "name": "SK텔레콤",
+            "net": -5447156250
+          },
+          {
+            "code": "000700",
+            "name": "유수홀딩스",
+            "net": -4562717555
+          }
+        ]
+      }
+    },
+    "kosdaq": {
+      "foreign": {
+        "buy": [
+          {
+            "code": "0091L0",
+            "name": "엔키화이트햇",
+            "net": 14372670700
+          },
+          {
+            "code": "196170",
+            "name": "알테오젠",
+            "net": 10002334150
+          },
+          {
+            "code": "042510",
+            "name": "라온시큐어",
+            "net": 9399319225
+          },
+          {
+            "code": "263860",
+            "name": "지니언스",
+            "net": 8790937900
+          },
+          {
+            "code": "277810",
+            "name": "레인보우로보틱스",
+            "net": 7699603000
+          },
+          {
+            "code": "140410",
+            "name": "메지온",
+            "net": 6807856300
+          },
+          {
+            "code": "437730",
+            "name": "삼현",
+            "net": 5279059350
+          },
+          {
+            "code": "290550",
+            "name": "디케이티",
+            "net": 4024904600
+          },
+          {
+            "code": "319660",
+            "name": "피에스케이",
+            "net": 3997051000
+          },
+          {
+            "code": "017890",
+            "name": "한국알콜",
+            "net": 3892755855
+          }
+        ],
+        "sell": [
+          {
+            "code": "356680",
+            "name": "엑스게이트",
+            "net": -28806672225
+          },
+          {
+            "code": "456010",
+            "name": "아이씨티케이",
+            "net": -16118073150
+          },
+          {
+            "code": "053800",
+            "name": "안랩",
+            "net": -11112046000
+          },
+          {
+            "code": "038500",
+            "name": "삼표시멘트",
+            "net": -8626874915
+          },
+          {
+            "code": "050890",
+            "name": "쏠리드",
+            "net": -6815140585
+          },
+          {
+            "code": "086520",
+            "name": "에코프로",
+            "net": -6271093550
+          },
+          {
+            "code": "222800",
+            "name": "심텍",
+            "net": -5924669650
+          },
+          {
+            "code": "083650",
+            "name": "비에이치아이",
+            "net": -5547768700
+          },
+          {
+            "code": "0159M0",
+            "name": "엠디에스코리아",
+            "net": -5449449960
+          },
+          {
+            "code": "036930",
+            "name": "주성엔지니어링",
+            "net": -5085711100
+          }
+        ]
+      },
+      "institution": {
+        "buy": [
+          {
+            "code": "0091L0",
+            "name": "엔키화이트햇",
+            "net": 14836331600
+          },
+          {
+            "code": "356680",
+            "name": "엑스게이트",
+            "net": 10201855850
+          },
+          {
+            "code": "053800",
+            "name": "안랩",
+            "net": 7876153000
+          },
+          {
+            "code": "456010",
+            "name": "아이씨티케이",
+            "net": 6967397925
+          },
+          {
+            "code": "347700",
+            "name": "스피어",
+            "net": 6748194025
+          },
+          {
+            "code": "083650",
+            "name": "비에이치아이",
+            "net": 5441413450
+          },
+          {
+            "code": "475960",
+            "name": "토모큐브",
+            "net": 3993542000
+          },
+          {
+            "code": "310210",
+            "name": "보로노이",
+            "net": 3914058250
+          },
+          {
+            "code": "214150",
+            "name": "클래시스",
+            "net": 3384174925
+          },
+          {
+            "code": "031980",
+            "name": "피에스케이홀딩스",
+            "net": 3311613450
+          }
+        ],
+        "sell": [
+          {
+            "code": "0159M0",
+            "name": "엠디에스코리아",
+            "net": -25711450920
+          },
+          {
+            "code": "319660",
+            "name": "피에스케이",
+            "net": -6407899700
+          },
+          {
+            "code": "095340",
+            "name": "ISC",
+            "net": -5523256550
+          },
+          {
+            "code": "222800",
+            "name": "심텍",
+            "net": -4802872200
+          },
+          {
+            "code": "036930",
+            "name": "주성엔지니어링",
+            "net": -4395730100
+          },
+          {
+            "code": "437730",
+            "name": "삼현",
+            "net": -4346981600
+          },
+          {
+            "code": "491000",
+            "name": "리브스메드",
+            "net": -4346087850
+          },
+          {
+            "code": "290550",
+            "name": "디케이티",
+            "net": -3822772625
+          },
+          {
+            "code": "394800",
+            "name": "쓰리빌리언",
+            "net": -3702297415
+          },
+          {
+            "code": "084370",
+            "name": "유진테크",
+            "net": -3451577450
+          }
+        ]
+      }
+    }
+  }
+}
