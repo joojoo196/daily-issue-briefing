@@ -38,20 +38,19 @@ function latestClosedDay() {
 
 /**
  * Days to run without --date. GitHub's scheduler can start a run many hours
- * late, so instead of trusting the clock we fill every day after the newest one
- * already published, and always redo the latest closed day (late disclosures).
+ * late, and a day can fail (KRX throttling), so instead of trusting the clock we
+ * run every weekday of the last MAX_CATCH_UP_DAYS days that is not published yet
+ * (holidays cost one request each and are skipped), and always redo the latest
+ * closed day (late disclosures).
  */
 async function daysToRun(out) {
   const end = latestClosedDay();
   const idx = (await readJson(path.join(out, 'index.json'))) ?? { dates: [] };
-  const newest = idx.dates[0]?.replace(/-/g, '');
-  let start = newest && newest < end ? shiftDate(newest, 1) : end;
-  const floor = shiftDate(end, -(MAX_CATCH_UP_DAYS - 1));
-  if (start < floor) start = floor;
+  const have = new Set(idx.dates.map((d) => d.replace(/-/g, '')));
   const days = [];
-  for (let d = start; d <= end; d = shiftDate(d, 1)) {
+  for (let d = shiftDate(end, -(MAX_CATCH_UP_DAYS - 1)); d <= end; d = shiftDate(d, 1)) {
     const wd = new Date(Date.UTC(+d.slice(0, 4), +d.slice(4, 6) - 1, +d.slice(6, 8))).getUTCDay();
-    if (wd !== 0 && wd !== 6) days.push(d);
+    if (wd !== 0 && wd !== 6 && (!have.has(d) || d === end)) days.push(d);
   }
   return days;
 }

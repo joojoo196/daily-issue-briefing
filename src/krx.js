@@ -18,8 +18,9 @@ async function krx(params, attempt = 1) {
     const json = await res.json();
     return json.OutBlock_1 ?? json.output ?? json.block1 ?? [];
   } catch (e) {
-    if (attempt >= 3) throw new Error(`KRX ${params.bld} failed: ${e.message}`);
-    await sleep(1000 * attempt);
+    if (attempt >= 4) throw new Error(`KRX ${params.bld} failed: ${e.message}`);
+    // KRX throttles bursts (HTTP 403); back off longer each time: 5s, 15s, 30s.
+    await sleep([5000, 15000, 30000][attempt - 1]);
     return krx(params, attempt + 1);
   }
 }
