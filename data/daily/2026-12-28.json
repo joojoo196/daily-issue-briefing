@@ -1,0 +1,3297 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2027-01-02T13:09:21.272+09:00",
+  "sources": {
+    "prices": "KRX 정보데이터시스템",
+    "disclosures": "금융감독원 DART"
+  },
+  "summary": "코스피는 2.05% 내려 5,139.09, 코스닥은 0.06% 올라 737.70에 마감했습니다. 코스피에서는 기관(1.80조 원)과 외국인(5,482억 원)이 순매수하고, 개인(2.28조 원)은 순매도했습니다. 업종·테마는 바이오(+2.60%)·헬스케어(+2.47%)·보험(+1.33%)가 강했고, 반도체(−3.10%)·건설(−2.99%)·조선(−2.97%)가 약했습니다. 이슈 종목 가운데 상한가 6개, 하한가 1개, 공시 53개입니다.",
+  "sectorThemes": {
+    "up": [
+      {
+        "name": "바이오",
+        "index": "KRX 바이오 TOP 10 지수",
+        "kind": "테마",
+        "close": 2074.81,
+        "rate": 2.6,
+        "breadth": {
+          "total": 10,
+          "up": 9,
+          "down": 1
+        },
+        "leaders": [
+          {
+            "code": "0126Z0",
+            "name": "삼성에피스홀딩스",
+            "rate": 9.11
+          },
+          {
+            "code": "068270",
+            "name": "셀트리온",
+            "rate": 4.72
+          },
+          {
+            "code": "000250",
+            "name": "삼천당제약",
+            "rate": 3.75
+          }
+        ]
+      },
+      {
+        "name": "헬스케어",
+        "index": "KRX 헬스케어",
+        "kind": "섹터",
+        "close": 3567.47,
+        "rate": 2.47,
+        "breadth": {
+          "total": 48,
+          "up": 36,
+          "down": 12
+        },
+        "leaders": [
+          {
+            "code": "445680",
+            "name": "큐리옥스바이오시스템즈",
+            "rate": 18.69
+          },
+          {
+            "code": "376900",
+            "name": "로킷헬스케어",
+            "rate": 13.13
+          },
+          {
+            "code": "328130",
+            "name": "루닛",
+            "rate": 9.64
+          }
+        ]
+      },
+      {
+        "name": "보험",
+        "index": "KRX 보험",
+        "kind": "섹터",
+        "close": 3985.71,
+        "rate": 1.33,
+        "breadth": {
+          "total": 11,
+          "up": 9,
+          "down": 2
+        },
+        "leaders": [
+          {
+            "code": "001450",
+            "name": "현대해상",
+            "rate": 4.54
+          },
+          {
+            "code": "000370",
+            "name": "한화손해보험",
+            "rate": 4.29
+          },
+          {
+            "code": "085620",
+            "name": "미래에셋생명",
+            "rate": 3.9
+          }
+        ]
+      },
+      {
+        "name": "기술이전 바이오",
+        "index": "KRX 기술이전 바이오 지수",
+        "kind": "테마",
+        "close": 2534.15,
+        "rate": 1.05,
+        "breadth": {
+          "total": 15,
+          "up": 10,
+          "down": 5
+        },
+        "leaders": [
+          {
+            "code": "141080",
+            "name": "리가켐바이오",
+            "rate": 4.86
+          },
+          {
+            "code": "226950",
+            "name": "올릭스",
+            "rate": 3.28
+          },
+          {
+            "code": "326030",
+            "name": "SK바이오팜",
+            "rate": 3.05
+          }
+        ]
+      },
+      {
+        "name": "인터넷",
+        "index": "KRX 인터넷 TOP 10 지수",
+        "kind": "테마",
+        "close": 859.44,
+        "rate": 0.99,
+        "breadth": {
+          "total": 10,
+          "up": 5,
+          "down": 5
+        },
+        "leaders": [
+          {
+            "code": "053800",
+            "name": "안랩",
+            "rate": 14.53
+          },
+          {
+            "code": "189300",
+            "name": "인텔리안테크",
+            "rate": 3
+          },
+          {
+            "code": "178320",
+            "name": "서진시스템",
+            "rate": 0.19
+          }
+        ]
+      }
+    ],
+    "down": [
+      {
+        "name": "반도체",
+        "index": "KRX 반도체",
+        "kind": "섹터",
+        "close": 9085.23,
+        "rate": -3.1,
+        "breadth": {
+          "total": 21,
+          "up": 0,
+          "down": 21
+        },
+        "leaders": [
+          {
+            "code": "131290",
+            "name": "티에스이",
+            "rate": -5.25
+          },
+          {
+            "code": "042700",
+            "name": "한미반도체",
+            "rate": -4.12
+          },
+          {
+            "code": "036930",
+            "name": "주성엔지니어링",
+            "rate": -4.01
+          }
+        ]
+      },
+      {
+        "name": "건설",
+        "index": "KRX 건설",
+        "kind": "섹터",
+        "close": 1230.83,
+        "rate": -2.99,
+        "breadth": {
+          "total": 16,
+          "up": 0,
+          "down": 16
+        },
+        "leaders": [
+          {
+            "code": "006360",
+            "name": "GS건설",
+            "rate": -7.62
+          },
+          {
+            "code": "047040",
+            "name": "대우건설",
+            "rate": -4.87
+          },
+          {
+            "code": "038500",
+            "name": "삼표시멘트",
+            "rate": -4.6
+          }
+        ]
+      },
+      {
+        "name": "조선",
+        "index": "KRX 조선 TOP10 지수",
+        "kind": "테마",
+        "close": 3223.78,
+        "rate": -2.97,
+        "breadth": {
+          "total": 10,
+          "up": 1,
+          "down": 9
+        },
+        "leaders": [
+          {
+            "code": "071970",
+            "name": "HD현대마린엔진",
+            "rate": -5.82
+          },
+          {
+            "code": "010140",
+            "name": "삼성중공업",
+            "rate": -4.29
+          },
+          {
+            "code": "042660",
+            "name": "한화오션",
+            "rate": -3.64
+          }
+        ]
+      },
+      {
+        "name": "AI 반도체",
+        "index": "KRX AI 반도체 지수",
+        "kind": "테마",
+        "close": 12546.08,
+        "rate": -2.8,
+        "breadth": {
+          "total": 20,
+          "up": 1,
+          "down": 19
+        },
+        "leaders": [
+          {
+            "code": "131290",
+            "name": "티에스이",
+            "rate": -5.25
+          },
+          {
+            "code": "281820",
+            "name": "케이씨텍",
+            "rate": -4.52
+          },
+          {
+            "code": "042700",
+            "name": "한미반도체",
+            "rate": -4.12
+          }
+        ]
+      },
+      {
+        "name": "경기소비재",
+        "index": "KRX 경기소비재",
+        "kind": "섹터",
+        "close": 1573.84,
+        "rate": -2.44,
+        "breadth": {
+          "total": 20,
+          "up": 2,
+          "down": 16
+        },
+        "leaders": [
+          {
+            "code": "180640",
+            "name": "한진칼",
+            "rate": -5.09
+          },
+          {
+            "code": "066570",
+            "name": "LG전자",
+            "rate": -4.39
+          },
+          {
+            "code": "499790",
+            "name": "GS피앤엘",
+            "rate": -3.42
+          }
+        ]
+      }
+    ],
+    "all": [
+      {
+        "name": "바이오",
+        "kind": "테마",
+        "rate": 2.6
+      },
+      {
+        "name": "헬스케어",
+        "kind": "섹터",
+        "rate": 2.47
+      },
+      {
+        "name": "보험",
+        "kind": "섹터",
+        "rate": 1.33
+      },
+      {
+        "name": "기술이전 바이오",
+        "kind": "테마",
+        "rate": 1.05
+      },
+      {
+        "name": "인터넷",
+        "kind": "테마",
+        "rate": 0.99
+      },
+      {
+        "name": "에너지화학",
+        "kind": "섹터",
+        "rate": 0.78
+      },
+      {
+        "name": "게임",
+        "kind": "테마",
+        "rate": 0.68
+      },
+      {
+        "name": "2차전지",
+        "kind": "테마",
+        "rate": 0.07
+      },
+      {
+        "name": "유틸리티",
+        "kind": "섹터",
+        "rate": -0.19
+      },
+      {
+        "name": "철강",
+        "kind": "섹터",
+        "rate": -0.26
+      },
+      {
+        "name": "은행",
+        "kind": "섹터",
+        "rate": -0.33
+      },
+      {
+        "name": "K콘텐츠",
+        "kind": "섹터",
+        "rate": -0.35
+      },
+      {
+        "name": "방산",
+        "kind": "테마",
+        "rate": -0.44
+      },
+      {
+        "name": "필수소비재",
+        "kind": "섹터",
+        "rate": -0.46
+      },
+      {
+        "name": "AI 전력인프라",
+        "kind": "테마",
+        "rate": -1.25
+      },
+      {
+        "name": "방송통신",
+        "kind": "섹터",
+        "rate": -1.29
+      },
+      {
+        "name": "전기차",
+        "kind": "테마",
+        "rate": -1.48
+      },
+      {
+        "name": "소버린 AI",
+        "kind": "테마",
+        "rate": -1.53
+      },
+      {
+        "name": "기계장비",
+        "kind": "섹터",
+        "rate": -1.6
+      },
+      {
+        "name": "운송",
+        "kind": "섹터",
+        "rate": -1.69
+      },
+      {
+        "name": "자동차",
+        "kind": "섹터",
+        "rate": -1.91
+      },
+      {
+        "name": "증권",
+        "kind": "섹터",
+        "rate": -2.32
+      },
+      {
+        "name": "경기소비재",
+        "kind": "섹터",
+        "rate": -2.44
+      },
+      {
+        "name": "AI 반도체",
+        "kind": "테마",
+        "rate": -2.8
+      },
+      {
+        "name": "조선",
+        "kind": "테마",
+        "rate": -2.97
+      },
+      {
+        "name": "건설",
+        "kind": "섹터",
+        "rate": -2.99
+      },
+      {
+        "name": "반도체",
+        "kind": "섹터",
+        "rate": -3.1
+      }
+    ]
+  },
+  "market": {
+    "kospi": {
+      "name": "코스피",
+      "index": {
+        "close": 5139.09,
+        "change": -107.34,
+        "rate": -2.05
+      },
+      "breadth": {
+        "up": 244,
+        "down": 620,
+        "flat": 70
+      },
+      "investors": {
+        "foreign": 548175122095,
+        "institution": 1803777539351,
+        "individual": -2284946471388,
+        "otherCorp": -48787217567
+      }
+    },
+    "kosdaq": {
+      "name": "코스닥",
+      "index": {
+        "close": 737.7,
+        "change": 0.47,
+        "rate": 0.06
+      },
+      "breadth": {
+        "up": 603,
+        "down": 1061,
+        "flat": 177
+      },
+      "investors": {
+        "foreign": 187652874025,
+        "institution": 213246505502,
+        "individual": -426738590800,
+        "otherCorp": 27455553177
+      }
+    }
+  },
+  "categoryCounts": {
+    "상한가": 6,
+    "하한가": 1,
+    "급등": 0,
+    "급락": 0,
+    "거래량 폭발": 2,
+    "거래대금 상위": 2,
+    "신고가": 0,
+    "신저가": 0,
+    "공시": 53,
+    "수급": 5,
+    "신규상장": 0
+  },
+  "issues": [
+    {
+      "code": "223310",
+      "name": "한국첨단솔루션",
+      "market": "코스닥",
+      "division": "투자주의환기종목(소속부없음)",
+      "close": 2740,
+      "change": 630,
+      "changeRate": 29.86,
+      "volume": 584349,
+      "tradingValue": 1581848017,
+      "marketCap": 37369114620,
+      "volumeRatio": 32.3,
+      "return5d": 29.2,
+      "categories": [
+        "상한가"
+      ],
+      "labels": [
+        "상한가"
+      ],
+      "flows": {},
+      "disclosures": [],
+      "score": 59.9,
+      "industry": "유통",
+      "themes": []
+    },
+    {
+      "code": "086040",
+      "name": "바이오톡스텍",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 4235,
+      "change": 975,
+      "changeRate": 29.91,
+      "volume": 2175796,
+      "tradingValue": 8749808337,
+      "marketCap": 67583176045,
+      "volumeRatio": 31.4,
+      "return5d": 84.9,
+      "categories": [
+        "상한가",
+        "거래량 폭발"
+      ],
+      "labels": [
+        "상한가"
+      ],
+      "flows": {},
+      "disclosures": [],
+      "score": 59.8,
+      "industry": "일반서비스",
+      "themes": []
+    },
+    {
+      "code": "0158J0",
+      "name": "제논",
+      "market": "코스닥",
+      "division": "중견기업부",
+      "close": 29700,
+      "change": 6850,
+      "changeRate": 29.98,
+      "volume": 8278043,
+      "tradingValue": 237253383000,
+      "marketCap": 412737930000,
+      "volumeRatio": 0.1,
+      "return5d": null,
+      "categories": [
+        "상한가",
+        "거래대금 상위",
+        "수급"
+      ],
+      "labels": [
+        "상한가",
+        "외국인 순매수 10위"
+      ],
+      "flows": {
+        "foreign": 5225107925
+      },
+      "disclosures": [],
+      "score": 53.5,
+      "valueRank": 3,
+      "industry": "IT 서비스",
+      "themes": []
+    },
+    {
+      "code": "950200",
+      "name": "소마젠",
+      "market": "코스닥",
+      "division": "외국기업(소속부없음)",
+      "close": 5230,
+      "change": 1200,
+      "changeRate": 29.78,
+      "volume": 2396687,
+      "tradingValue": 12063842829,
+      "marketCap": 100604557190,
+      "volumeRatio": 4.2,
+      "return5d": 98.9,
+      "categories": [
+        "상한가"
+      ],
+      "labels": [
+        "상한가"
+      ],
+      "flows": {},
+      "disclosures": [],
+      "score": 48.1,
+      "industry": "일반서비스",
+      "themes": []
+    },
+    {
+      "code": "290560",
+      "name": "파라택시스이더리움",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 2245,
+      "change": 517,
+      "changeRate": 29.92,
+      "volume": 193663,
+      "tradingValue": 429305828,
+      "marketCap": 25102164425,
+      "volumeRatio": 3.5,
+      "return5d": 16.6,
+      "categories": [
+        "상한가"
+      ],
+      "labels": [
+        "상한가"
+      ],
+      "flows": {},
+      "disclosures": [],
+      "score": 47.1,
+      "industry": "IT 서비스",
+      "themes": []
+    },
+    {
+      "code": "192410",
+      "name": "오늘이엔엠",
+      "market": "코스닥",
+      "division": "중견기업부",
+      "close": 2380,
+      "change": 260,
+      "changeRate": 12.26,
+      "volume": 1349930,
+      "tradingValue": 3243359691,
+      "marketCap": 59942463420,
+      "volumeRatio": 10.5,
+      "return5d": -10.4,
+      "categories": [
+        "거래량 폭발",
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "주요사항보고서(무상증자결정)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000206"
+        },
+        {
+          "title": "주권매매거래정지              (무상증자)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900239"
+        }
+      ],
+      "score": 45.8,
+      "industry": "전기·전자",
+      "themes": []
+    },
+    {
+      "code": "047400",
+      "name": "유니온머티리얼",
+      "market": "코스피",
+      "division": "",
+      "close": 4625,
+      "change": 1065,
+      "changeRate": 29.92,
+      "volume": 396843,
+      "tradingValue": 1835398875,
+      "marketCap": 38850000000,
+      "volumeRatio": 2.7,
+      "return5d": 69.1,
+      "categories": [
+        "상한가"
+      ],
+      "labels": [
+        "상한가"
+      ],
+      "flows": {},
+      "disclosures": [],
+      "score": 45.7,
+      "industry": "비금속",
+      "themes": []
+    },
+    {
+      "code": "002410",
+      "name": "범양건영",
+      "market": "코스피",
+      "division": "",
+      "close": 63,
+      "change": -1872,
+      "changeRate": -96.74,
+      "volume": 13837539,
+      "tradingValue": 1210054049,
+      "marketCap": 1731228660,
+      "volumeRatio": null,
+      "return5d": -96.7,
+      "categories": [
+        "하한가"
+      ],
+      "labels": [
+        "하한가"
+      ],
+      "flows": {},
+      "disclosures": [],
+      "score": 40,
+      "industry": "건설",
+      "themes": []
+    },
+    {
+      "code": "059090",
+      "name": "미코",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 20700,
+      "change": -2200,
+      "changeRate": -9.61,
+      "volume": 576656,
+      "tradingValue": 12172060025,
+      "marketCap": 691727304600,
+      "volumeRatio": 1,
+      "return5d": -18.2,
+      "categories": [
+        "수급",
+        "공시"
+      ],
+      "labels": [
+        "외국인 순매도 10위"
+      ],
+      "flows": {
+        "foreign": -2842655475
+      },
+      "disclosures": [
+        {
+          "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900521"
+        }
+      ],
+      "score": 28.6,
+      "industry": "전기·전자",
+      "themes": []
+    },
+    {
+      "code": "457600",
+      "name": "벡트로보틱스",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 2815,
+      "change": -430,
+      "changeRate": -13.25,
+      "volume": 392501,
+      "tradingValue": 1142494657,
+      "marketCap": 38586612500,
+      "volumeRatio": 0.6,
+      "return5d": -0.9,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000535"
+        }
+      ],
+      "score": 28.3,
+      "industry": "전기·전자",
+      "themes": []
+    },
+    {
+      "code": "196170",
+      "name": "알테오젠",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 173900,
+      "change": -2400,
+      "changeRate": -1.36,
+      "volume": 382284,
+      "tradingValue": 66806414100,
+      "marketCap": 12115627433700,
+      "volumeRatio": 1,
+      "return5d": -4.7,
+      "categories": [
+        "수급",
+        "공시"
+      ],
+      "labels": [
+        "외국인 순매수 4위"
+      ],
+      "flows": {
+        "foreign": 9786980000
+      },
+      "disclosures": [
+        {
+          "title": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900746"
+        },
+        {
+          "title": "[기재정정]주요사항보고서(회사합병결정)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000356"
+        },
+        {
+          "title": "[기재정정]증권신고서(합병)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000385"
+        }
+      ],
+      "score": 25.4,
+      "industry": "일반서비스",
+      "themes": [
+        "바이오",
+        "헬스케어",
+        "기술이전 바이오"
+      ]
+    },
+    {
+      "code": "026910",
+      "name": "광진실업",
+      "market": "코스닥",
+      "division": "관리종목(소속부없음)",
+      "close": 832,
+      "change": -48,
+      "changeRate": -5.45,
+      "volume": 179261,
+      "tradingValue": 148408069,
+      "marketCap": 7166474432,
+      "volumeRatio": 0.6,
+      "return5d": -22.2,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "소송등의제기ㆍ신청(경영권분쟁소송)              (직무집행정지 및 직무대행자선임신청)",
+          "weight": 8,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900858"
+        },
+        {
+          "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+          "weight": 8,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000517"
+        },
+        {
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000512"
+        },
+        {
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000500"
+        }
+      ],
+      "score": 25.4,
+      "industry": "금속",
+      "themes": []
+    },
+    {
+      "code": "083470",
+      "name": "이엠앤아이",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 898,
+      "change": -51,
+      "changeRate": -5.37,
+      "volume": 47167,
+      "tradingValue": 43199310,
+      "marketCap": 19163615442,
+      "volumeRatio": 0.6,
+      "return5d": 0.7,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "유상증자최종발행가액확정              (제3자배정-소액공모)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900711"
+        },
+        {
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000522"
+        }
+      ],
+      "score": 25.4,
+      "industry": "화학",
+      "themes": []
+    },
+    {
+      "code": "109070",
+      "name": "주성코퍼레이션",
+      "market": "코스피",
+      "division": "",
+      "close": 4480,
+      "change": 5,
+      "changeRate": 0.11,
+      "volume": 35560,
+      "tradingValue": 159201770,
+      "marketCap": 56222387200,
+      "volumeRatio": 2.3,
+      "return5d": 7.6,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "합병등종료보고서(합병)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000149"
+        },
+        {
+          "title": "합병등종료보고서(합병)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000146"
+        }
+      ],
+      "score": 24.9,
+      "industry": "전기·전자",
+      "themes": []
+    },
+    {
+      "code": "011560",
+      "name": "세보엠이씨",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 23100,
+      "change": 0,
+      "changeRate": 0,
+      "volume": 70105,
+      "tradingValue": 1621059325,
+      "marketCap": 232960543200,
+      "volumeRatio": 2.1,
+      "return5d": 2,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900424"
+        },
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900180"
+        }
+      ],
+      "score": 24.3,
+      "industry": "건설",
+      "themes": []
+    },
+    {
+      "code": "005960",
+      "name": "동부건설",
+      "market": "코스피",
+      "division": "",
+      "close": 7160,
+      "change": 150,
+      "changeRate": 2.14,
+      "volume": 121894,
+      "tradingValue": 855412770,
+      "marketCap": 164298107080,
+      "volumeRatio": 1.3,
+      "return5d": 15.5,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800774"
+        },
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800759"
+        },
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800670"
+        }
+      ],
+      "score": 23.7,
+      "industry": "건설",
+      "themes": []
+    },
+    {
+      "code": "053300",
+      "name": "한국정보인증",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 10050,
+      "change": 140,
+      "changeRate": 1.41,
+      "volume": 6987796,
+      "tradingValue": 74005066100,
+      "marketCap": 397629717300,
+      "volumeRatio": 1.1,
+      "return5d": 2.4,
+      "categories": [
+        "거래대금 상위",
+        "수급",
+        "공시"
+      ],
+      "labels": [
+        "기관 순매도 6위"
+      ],
+      "flows": {
+        "institution": -3440571490
+      },
+      "disclosures": [
+        {
+          "title": "주요사항보고서(회사합병결정)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000279"
+        }
+      ],
+      "score": 23,
+      "valueRank": 18,
+      "industry": "IT 서비스",
+      "themes": []
+    },
+    {
+      "code": "375500",
+      "name": "DL이앤씨",
+      "market": "코스피",
+      "division": "",
+      "close": 49850,
+      "change": -1350,
+      "changeRate": -2.64,
+      "volume": 88693,
+      "tradingValue": 4443426775,
+      "marketCap": 1928877106550,
+      "volumeRatio": 0.4,
+      "return5d": 3.9,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800254"
+        },
+        {
+          "title": "단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800183"
+        }
+      ],
+      "score": 22.6,
+      "industry": "건설",
+      "themes": [
+        "건설"
+      ]
+    },
+    {
+      "code": "060980",
+      "name": "HL홀딩스",
+      "market": "코스피",
+      "division": "",
+      "close": 38450,
+      "change": -1650,
+      "changeRate": -4.11,
+      "volume": 51246,
+      "tradingValue": 1981882000,
+      "marketCap": 344371542150,
+      "volumeRatio": 1.8,
+      "return5d": 14.8,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800673"
+        }
+      ],
+      "score": 22.5,
+      "industry": "기타금융",
+      "themes": []
+    },
+    {
+      "code": "0007C0",
+      "name": "아크릴",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 16390,
+      "change": 650,
+      "changeRate": 4.13,
+      "volume": 294922,
+      "tradingValue": 4852647650,
+      "marketCap": 131617010360,
+      "volumeRatio": 1.6,
+      "return5d": 8.1,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결(자율공시)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900346"
+        }
+      ],
+      "score": 21.8,
+      "industry": "IT 서비스",
+      "themes": []
+    },
+    {
+      "code": "207940",
+      "name": "삼성바이오로직스",
+      "market": "코스피",
+      "division": "",
+      "close": 1464000,
+      "change": 38000,
+      "changeRate": 2.66,
+      "volume": 51090,
+      "tradingValue": 74766594500,
+      "marketCap": 71093232264000,
+      "volumeRatio": 0.8,
+      "return5d": 6.3,
+      "categories": [
+        "수급",
+        "공시"
+      ],
+      "labels": [
+        "기관 순매수 10위"
+      ],
+      "flows": {
+        "institution": 19814147500
+      },
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800427"
+        }
+      ],
+      "score": 21.7,
+      "industry": "제약",
+      "themes": [
+        "바이오",
+        "헬스케어"
+      ]
+    },
+    {
+      "code": "066980",
+      "name": "한성크린텍",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 1021,
+      "change": -10,
+      "changeRate": -0.97,
+      "volume": 137236,
+      "tradingValue": 141409151,
+      "marketCap": 54900398263,
+      "volumeRatio": 1.1,
+      "return5d": -1.5,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900502"
+        },
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900490"
+        }
+      ],
+      "score": 21.5,
+      "industry": "일반서비스",
+      "themes": []
+    },
+    {
+      "code": "006740",
+      "name": "블루산업개발",
+      "market": "코스피",
+      "division": "",
+      "close": 3145,
+      "change": 75,
+      "changeRate": 2.44,
+      "volume": 7526,
+      "tradingValue": 23371750,
+      "marketCap": 32454516145,
+      "volumeRatio": 1.9,
+      "return5d": -2.3,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000505"
+        }
+      ],
+      "score": 21.1,
+      "industry": "종이·목재",
+      "themes": []
+    },
+    {
+      "code": "012170",
+      "name": "아센디오",
+      "market": "코스피",
+      "division": "",
+      "close": 3100,
+      "change": 70,
+      "changeRate": 2.31,
+      "volume": 20884,
+      "tradingValue": 63594990,
+      "marketCap": 31937278800,
+      "volumeRatio": 1.9,
+      "return5d": 0,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800589"
+        }
+      ],
+      "score": 21,
+      "industry": "오락·문화",
+      "themes": []
+    },
+    {
+      "code": "272290",
+      "name": "이녹스첨단소재",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 14970,
+      "change": 590,
+      "changeRate": 4.1,
+      "volume": 236167,
+      "tradingValue": 3520016405,
+      "marketCap": 298464509730,
+      "volumeRatio": 1.4,
+      "return5d": 7.7,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]유상증자결정(종속회사의주요경영사항)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900680"
+        }
+      ],
+      "score": 21,
+      "industry": "전기·전자",
+      "themes": []
+    },
+    {
+      "code": "215090",
+      "name": "솔디펜스",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 1239,
+      "change": -60,
+      "changeRate": -4.62,
+      "volume": 64575,
+      "tradingValue": 81648180,
+      "marketCap": 28689863979,
+      "volumeRatio": 1.2,
+      "return5d": -4.3,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900312"
+        }
+      ],
+      "score": 20.7,
+      "industry": "의료·정밀기기",
+      "themes": []
+    },
+    {
+      "code": "480370",
+      "name": "씨케이솔루션",
+      "market": "코스피",
+      "division": "",
+      "close": 1691,
+      "change": 60,
+      "changeRate": 3.68,
+      "volume": 175037,
+      "tradingValue": 295727354,
+      "marketCap": 54926060928,
+      "volumeRatio": 1.4,
+      "return5d": 1.7,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800128"
+        }
+      ],
+      "score": 20.6,
+      "industry": "기계·장비",
+      "themes": []
+    },
+    {
+      "code": "335810",
+      "name": "프리시젼바이오",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 1411,
+      "change": 0,
+      "changeRate": 0,
+      "volume": 3667,
+      "tradingValue": 5128621,
+      "marketCap": 30970752966,
+      "volumeRatio": 0.3,
+      "return5d": 4.1,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900552"
+        },
+        {
+          "title": "단일판매ㆍ공급계약해지",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900542"
+        }
+      ],
+      "score": 20,
+      "industry": "의료·정밀기기",
+      "themes": []
+    },
+    {
+      "code": "121890",
+      "name": "에스디시스템",
+      "market": "코스닥",
+      "division": "중견기업부",
+      "close": 2070,
+      "change": -75,
+      "changeRate": -3.5,
+      "volume": 38912,
+      "tradingValue": 81711730,
+      "marketCap": 27513293220,
+      "volumeRatio": 1.2,
+      "return5d": -11.2,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900327"
+        }
+      ],
+      "score": 19.6,
+      "industry": "전기·전자",
+      "themes": []
+    },
+    {
+      "code": "456070",
+      "name": "이엔셀",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 7130,
+      "change": -330,
+      "changeRate": -4.42,
+      "volume": 148334,
+      "tradingValue": 1065162530,
+      "marketCap": 78640456210,
+      "volumeRatio": 1,
+      "return5d": -1.4,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]투자판단관련주요경영사항(임상시험계획변경승인)              (샤르코마리투스(CharcotMarieTooth disease, CMT) 1A형 환자를 대상으로 EN001의 유효성 및 안전성을 평가하기 위해 1b/2a상 임상시험계획 변경승인)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900420"
+        }
+      ],
+      "score": 19.4,
+      "industry": "제약",
+      "themes": []
+    },
+    {
+      "code": "361390",
+      "name": "제노코",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 10900,
+      "change": -440,
+      "changeRate": -3.88,
+      "volume": 13636,
+      "tradingValue": 150979140,
+      "marketCap": 106126552900,
+      "volumeRatio": 0.5,
+      "return5d": -0.7,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900488"
+        }
+      ],
+      "score": 18.9,
+      "industry": "전기·전자",
+      "themes": []
+    },
+    {
+      "code": "002990",
+      "name": "금호건설",
+      "market": "코스피",
+      "division": "",
+      "close": 10340,
+      "change": 350,
+      "changeRate": 3.5,
+      "volume": 606476,
+      "tradingValue": 6138401435,
+      "marketCap": 385268131160,
+      "volumeRatio": 0.6,
+      "return5d": 1.6,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800437"
+        }
+      ],
+      "score": 18.5,
+      "industry": "건설",
+      "themes": []
+    },
+    {
+      "code": "003160",
+      "name": "디아이",
+      "market": "코스피",
+      "division": "",
+      "close": 28800,
+      "change": -1050,
+      "changeRate": -3.52,
+      "volume": 221259,
+      "tradingValue": 6372344600,
+      "marketCap": 815040000000,
+      "volumeRatio": 0.4,
+      "return5d": -5.9,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결(자율공시)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800116"
+        }
+      ],
+      "score": 18.5,
+      "industry": "의료·정밀기기",
+      "themes": [
+        "AI 반도체"
+      ]
+    },
+    {
+      "code": "323350",
+      "name": "다원넥스뷰",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 14000,
+      "change": -500,
+      "changeRate": -3.45,
+      "volume": 62281,
+      "tradingValue": 874339730,
+      "marketCap": 112150808000,
+      "volumeRatio": 0.5,
+      "return5d": -8.8,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900459"
+        }
+      ],
+      "score": 18.4,
+      "industry": "기계·장비",
+      "themes": []
+    },
+    {
+      "code": "068790",
+      "name": "DMS",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 6360,
+      "change": -150,
+      "changeRate": -2.3,
+      "volume": 15234,
+      "tradingValue": 97562570,
+      "marketCap": 141091028640,
+      "volumeRatio": 1.2,
+      "return5d": -2.3,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900409"
+        }
+      ],
+      "score": 18.4,
+      "industry": "기계·장비",
+      "themes": []
+    },
+    {
+      "code": "420770",
+      "name": "기가비스",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 84000,
+      "change": -2700,
+      "changeRate": -3.11,
+      "volume": 74865,
+      "tradingValue": 6238734500,
+      "marketCap": 1064763672000,
+      "volumeRatio": 0.7,
+      "return5d": -6,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900416"
+        }
+      ],
+      "score": 18.1,
+      "industry": "기계·장비",
+      "themes": [
+        "AI 반도체"
+      ]
+    },
+    {
+      "code": "064350",
+      "name": "현대로템",
+      "market": "코스피",
+      "division": "",
+      "close": 70900,
+      "change": -2100,
+      "changeRate": -2.88,
+      "volume": 245918,
+      "tradingValue": 17665021900,
+      "marketCap": 7738188573700,
+      "volumeRatio": 0.6,
+      "return5d": 4.9,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800027"
+        }
+      ],
+      "score": 17.9,
+      "industry": "운송장비·부품",
+      "themes": [
+        "방산",
+        "기계장비"
+      ]
+    },
+    {
+      "code": "000210",
+      "name": "DL",
+      "market": "코스피",
+      "division": "",
+      "close": 46650,
+      "change": -1250,
+      "changeRate": -2.61,
+      "volume": 45696,
+      "tradingValue": 2154911425,
+      "marketCap": 977591988600,
+      "volumeRatio": 0.3,
+      "return5d": 6.4,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800190"
+        }
+      ],
+      "score": 17.6,
+      "industry": "화학",
+      "themes": [
+        "에너지화학"
+      ]
+    },
+    {
+      "code": "036530",
+      "name": "SNT홀딩스",
+      "market": "코스피",
+      "division": "",
+      "close": 44000,
+      "change": -450,
+      "changeRate": -1.01,
+      "volume": 13881,
+      "tradingValue": 604994625,
+      "marketCap": 655426904000,
+      "volumeRatio": 1.3,
+      "return5d": 12.1,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800041"
+        }
+      ],
+      "score": 17.5,
+      "industry": "기타금융",
+      "themes": [
+        "자동차"
+      ]
+    },
+    {
+      "code": "014790",
+      "name": "HL D&I",
+      "market": "코스피",
+      "division": "",
+      "close": 2480,
+      "change": -60,
+      "changeRate": -2.36,
+      "volume": 26695,
+      "tradingValue": 66877785,
+      "marketCap": 93889330480,
+      "volumeRatio": 0.4,
+      "return5d": 1.8,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800641"
+        }
+      ],
+      "score": 17.4,
+      "industry": "건설",
+      "themes": []
+    },
+    {
+      "code": "136150",
+      "name": "원일티엔아이",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 6980,
+      "change": -170,
+      "changeRate": -2.38,
+      "volume": 5556,
+      "tradingValue": 38849930,
+      "marketCap": 58499589400,
+      "volumeRatio": 0.4,
+      "return5d": -7.4,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900638"
+        }
+      ],
+      "score": 17.4,
+      "industry": "기계·장비",
+      "themes": []
+    },
+    {
+      "code": "097230",
+      "name": "HJ중공업",
+      "market": "코스피",
+      "division": "",
+      "close": 12120,
+      "change": -280,
+      "changeRate": -2.26,
+      "volume": 207495,
+      "tradingValue": 2558018375,
+      "marketCap": 1094379569280,
+      "volumeRatio": 0.9,
+      "return5d": 1.6,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800724"
+        }
+      ],
+      "score": 17.3,
+      "industry": "건설",
+      "themes": [
+        "조선"
+      ]
+    },
+    {
+      "code": "019210",
+      "name": "와이지-원",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 11510,
+      "change": -270,
+      "changeRate": -2.29,
+      "volume": 322164,
+      "tradingValue": 3712128610,
+      "marketCap": 428099809280,
+      "volumeRatio": 0.7,
+      "return5d": -2.5,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900736"
+        }
+      ],
+      "score": 17.3,
+      "industry": "금속",
+      "themes": []
+    },
+    {
+      "code": "317770",
+      "name": "엑스페릭스",
+      "market": "코스닥",
+      "division": "벤처기업부",
+      "close": 1935,
+      "change": -43,
+      "changeRate": -2.17,
+      "volume": 98234,
+      "tradingValue": 190366399,
+      "marketCap": 73617496830,
+      "volumeRatio": 0.4,
+      "return5d": -0.9,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900435"
+        }
+      ],
+      "score": 17.2,
+      "industry": "전기·전자",
+      "themes": []
+    },
+    {
+      "code": "100840",
+      "name": "SNT에너지",
+      "market": "코스피",
+      "division": "",
+      "close": 27900,
+      "change": -600,
+      "changeRate": -2.11,
+      "volume": 48066,
+      "tradingValue": 1364003900,
+      "marketCap": 551334913200,
+      "volumeRatio": 0.7,
+      "return5d": 3.5,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800037"
+        }
+      ],
+      "score": 17.1,
+      "industry": "기계·장비",
+      "themes": []
+    },
+    {
+      "code": "025620",
+      "name": "차AI헬스케어",
+      "market": "코스피",
+      "division": "",
+      "close": 4525,
+      "change": 85,
+      "changeRate": 1.91,
+      "volume": 7835,
+      "tradingValue": 35425495,
+      "marketCap": 82372977825,
+      "volumeRatio": 0.5,
+      "return5d": 8.5,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800117"
+        }
+      ],
+      "score": 16.9,
+      "industry": "화학",
+      "themes": []
+    },
+    {
+      "code": "021320",
+      "name": "KCC건설",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 5620,
+      "change": -90,
+      "changeRate": -1.58,
+      "volume": 8573,
+      "tradingValue": 48197740,
+      "marketCap": 120268000000,
+      "volumeRatio": 0.4,
+      "return5d": 1.4,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900284"
+        }
+      ],
+      "score": 16.6,
+      "industry": "건설",
+      "themes": []
+    },
+    {
+      "code": "358570",
+      "name": "지아이이노베이션",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 10120,
+      "change": 130,
+      "changeRate": 1.3,
+      "volume": 771238,
+      "tradingValue": 7784203630,
+      "marketCap": 653042041520,
+      "volumeRatio": 0.7,
+      "return5d": -4.3,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "투자판단관련주요경영사항              (전임상 알레르기 파이프라인 GI-305, GI-307 및 GI-308의 전 세계(일본 제외) 개발 및 상업화 권리에 대한 기술이전 계약 체결)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900776"
+        }
+      ],
+      "score": 16.3,
+      "industry": "일반서비스",
+      "themes": []
+    },
+    {
+      "code": "412350",
+      "name": "레이저쎌",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 3870,
+      "change": -50,
+      "changeRate": -1.28,
+      "volume": 60430,
+      "tradingValue": 232361020,
+      "marketCap": 56513776410,
+      "volumeRatio": 0.2,
+      "return5d": -13,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900584"
+        }
+      ],
+      "score": 16.3,
+      "industry": "기계·장비",
+      "themes": []
+    },
+    {
+      "code": "340810",
+      "name": "시선AI",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 2890,
+      "change": 35,
+      "changeRate": 1.23,
+      "volume": 118367,
+      "tradingValue": 336080845,
+      "marketCap": 41026055630,
+      "volumeRatio": 0.3,
+      "return5d": -1,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결(자율공시)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900361"
+        }
+      ],
+      "score": 16.2,
+      "industry": "IT 서비스",
+      "themes": []
+    },
+    {
+      "code": "003520",
+      "name": "영진약품",
+      "market": "코스피",
+      "division": "",
+      "close": 656,
+      "change": -6,
+      "changeRate": -0.91,
+      "volume": 187803,
+      "tradingValue": 122344346,
+      "marketCap": 119977631536,
+      "volumeRatio": 0.3,
+      "return5d": 4.3,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800285"
+        }
+      ],
+      "score": 15.9,
+      "industry": "제약",
+      "themes": []
+    },
+    {
+      "code": "013360",
+      "name": "일성건설",
+      "market": "코스피",
+      "division": "",
+      "close": 1241,
+      "change": -4,
+      "changeRate": -0.32,
+      "volume": 122642,
+      "tradingValue": 151795130,
+      "marketCap": 67044876080,
+      "volumeRatio": 1.1,
+      "return5d": 2.6,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800212"
+        }
+      ],
+      "score": 15.9,
+      "industry": "건설",
+      "themes": []
+    },
+    {
+      "code": "282720",
+      "name": "금양그린파워",
+      "market": "코스닥",
+      "division": "중견기업부",
+      "close": 8720,
+      "change": -70,
+      "changeRate": -0.8,
+      "volume": 112723,
+      "tradingValue": 990109170,
+      "marketCap": 105682040000,
+      "volumeRatio": 0.2,
+      "return5d": -6.2,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900286"
+        }
+      ],
+      "score": 15.8,
+      "industry": "건설",
+      "themes": []
+    },
+    {
+      "code": "105740",
+      "name": "디케이락",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 9150,
+      "change": -70,
+      "changeRate": -0.76,
+      "volume": 159343,
+      "tradingValue": 1451288285,
+      "marketCap": 94780393950,
+      "volumeRatio": 0.3,
+      "return5d": -8.4,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약해지(자율공시)",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900242"
+        }
+      ],
+      "score": 15.8,
+      "industry": "기계·장비",
+      "themes": []
+    },
+    {
+      "code": "101680",
+      "name": "한국정밀기계",
+      "market": "코스닥",
+      "division": "중견기업부",
+      "close": 2425,
+      "change": -15,
+      "changeRate": -0.61,
+      "volume": 5167,
+      "tradingValue": 12479910,
+      "marketCap": 20379700000,
+      "volumeRatio": 0.9,
+      "return5d": 2.1,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900648"
+        }
+      ],
+      "score": 15.6,
+      "industry": "기계·장비",
+      "themes": []
+    },
+    {
+      "code": "402030",
+      "name": "코난테크놀로지",
+      "market": "코스닥",
+      "division": "기술성장기업부",
+      "close": 14980,
+      "change": -70,
+      "changeRate": -0.47,
+      "volume": 56470,
+      "tradingValue": 842313080,
+      "marketCap": 187511970240,
+      "volumeRatio": 0.3,
+      "return5d": -6.5,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900761"
+        }
+      ],
+      "score": 15.5,
+      "industry": "IT 서비스",
+      "themes": []
+    },
+    {
+      "code": "166090",
+      "name": "하나머티리얼즈",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 41150,
+      "change": -200,
+      "changeRate": -0.48,
+      "volume": 79786,
+      "tradingValue": 3256332350,
+      "marketCap": 813851285100,
+      "volumeRatio": 0.8,
+      "return5d": -6.1,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900413"
+        }
+      ],
+      "score": 15.5,
+      "industry": "전기·전자",
+      "themes": []
+    },
+    {
+      "code": "012450",
+      "name": "한화에어로스페이스",
+      "market": "코스피",
+      "division": "",
+      "close": 735000,
+      "change": -2000,
+      "changeRate": -0.27,
+      "volume": 82877,
+      "tradingValue": 61081645500,
+      "marketCap": 37899099735000,
+      "volumeRatio": 0.6,
+      "return5d": 17.2,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800686"
+        }
+      ],
+      "score": 15.3,
+      "industry": "운송장비·부품",
+      "themes": [
+        "방산"
+      ]
+    },
+    {
+      "code": "009460",
+      "name": "한창제지",
+      "market": "코스피",
+      "division": "",
+      "close": 2215,
+      "change": -5,
+      "changeRate": -0.23,
+      "volume": 3031,
+      "tradingValue": 6683505,
+      "marketCap": 27332404490,
+      "volumeRatio": 0.4,
+      "return5d": 1.6,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "[기재정정]단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800280"
+        }
+      ],
+      "score": 15.2,
+      "industry": "종이·목재",
+      "themes": []
+    },
+    {
+      "code": "089970",
+      "name": "브이엠",
+      "market": "코스닥",
+      "division": "우량기업부",
+      "close": 35450,
+      "change": -50,
+      "changeRate": -0.14,
+      "volume": 476276,
+      "tradingValue": 16519520825,
+      "marketCap": 944957504250,
+      "volumeRatio": 0.8,
+      "return5d": -1.3,
+      "categories": [
+        "공시"
+      ],
+      "labels": [],
+      "flows": {},
+      "disclosures": [
+        {
+          "title": "단일판매ㆍ공급계약체결",
+          "weight": 15,
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900282"
+        }
+      ],
+      "score": 15.1,
+      "industry": "기계·장비",
+      "themes": []
+    }
+  ],
+  "topDisclosures": [
+    {
+      "code": "000490",
+      "corp": "대동",
+      "market": "코스피",
+      "title": "부도발생(종속회사의주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228801224"
+    },
+    {
+      "code": "276040",
+      "corp": "스코넥",
+      "market": "코스닥",
+      "title": "주권매매거래정지해제              (상장폐지에 따른 정리매매 개시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900874"
+    },
+    {
+      "code": "005960",
+      "corp": "동부건설",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800774"
+    },
+    {
+      "code": "276040",
+      "corp": "스코넥",
+      "market": "코스닥",
+      "title": "기타시장안내              (코스닥시장위원회 개최 결과 및 상장폐지 결정 안내)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900810"
+    },
+    {
+      "code": "358570",
+      "corp": "지아이이노베이션",
+      "market": "코스닥",
+      "title": "투자판단관련주요경영사항              (전임상 알레르기 파이프라인 GI-305, GI-307 및 GI-308의 전 세계(일본 제외) 개발 및 상업화 권리에 대한 기술이전 계약 체결)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900776"
+    },
+    {
+      "code": "001470",
+      "corp": "삼부토건",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800763"
+    },
+    {
+      "code": "322780",
+      "corp": "코퍼스코리아",
+      "market": "코스닥",
+      "title": "주권매매거래정지기간변경              (상장적격성 실질심사 대상 결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900766"
+    },
+    {
+      "code": "005960",
+      "corp": "동부건설",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800759"
+    },
+    {
+      "code": "402030",
+      "corp": "코난테크놀로지",
+      "market": "코스닥",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900761"
+    },
+    {
+      "code": "457600",
+      "corp": "벡트로보틱스",
+      "market": "코스닥",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000535"
+    },
+    {
+      "code": "019210",
+      "corp": "와이지-원",
+      "market": "코스닥",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900736"
+    },
+    {
+      "code": "196170",
+      "corp": "알테오젠",
+      "market": "코스닥",
+      "title": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900746"
+    },
+    {
+      "code": "097230",
+      "corp": "HJ중공업",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800724"
+    },
+    {
+      "code": "083470",
+      "corp": "이엠앤아이",
+      "market": "코스닥",
+      "title": "유상증자최종발행가액확정              (제3자배정-소액공모)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900711"
+    },
+    {
+      "code": "083470",
+      "corp": "이엠앤아이",
+      "market": "코스닥",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000522"
+    },
+    {
+      "code": "012450",
+      "corp": "한화에어로스페이스",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800686"
+    },
+    {
+      "code": "005960",
+      "corp": "동부건설",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800670"
+    },
+    {
+      "code": "026910",
+      "corp": "광진실업",
+      "market": "코스닥",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000512"
+    },
+    {
+      "code": "026910",
+      "corp": "광진실업",
+      "market": "코스닥",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000500"
+    },
+    {
+      "code": "060980",
+      "corp": "HL홀딩스",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800673"
+    },
+    {
+      "code": "101680",
+      "corp": "한국정밀기계",
+      "market": "코스닥",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900648"
+    },
+    {
+      "code": "006740",
+      "corp": "블루산업개발",
+      "market": "코스피",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000505"
+    },
+    {
+      "code": "272290",
+      "corp": "이녹스첨단소재",
+      "market": "코스닥",
+      "title": "[기재정정]유상증자결정(종속회사의주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900680"
+    },
+    {
+      "code": "014790",
+      "corp": "HL D&I",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800641"
+    },
+    {
+      "code": "136150",
+      "corp": "원일티엔아이",
+      "market": "코스닥",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900638"
+    },
+    {
+      "code": "412350",
+      "corp": "레이저쎌",
+      "market": "코스닥",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900584"
+    },
+    {
+      "code": "012170",
+      "corp": "아센디오",
+      "market": "코스피",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800589"
+    },
+    {
+      "code": "083660",
+      "corp": "CSA 코스믹",
+      "market": "코스닥",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000452"
+    },
+    {
+      "code": "335810",
+      "corp": "프리시젼바이오",
+      "market": "코스닥",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900552"
+    },
+    {
+      "code": "335810",
+      "corp": "프리시젼바이오",
+      "market": "코스닥",
+      "title": "단일판매ㆍ공급계약해지",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900542"
+    },
+    {
+      "code": "059090",
+      "corp": "미코",
+      "market": "코스닥",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900521"
+    },
+    {
+      "code": "206400",
+      "corp": "아인스팩씨엔에스",
+      "market": "코스닥",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900516"
+    },
+    {
+      "code": "066980",
+      "corp": "한성크린텍",
+      "market": "코스닥",
+      "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900502"
+    },
+    {
+      "code": "066980",
+      "corp": "한성크린텍",
+      "market": "코스닥",
+      "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900490"
+    },
+    {
+      "code": "323350",
+      "corp": "다원넥스뷰",
+      "market": "코스닥",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900459"
+    },
+    {
+      "code": "361390",
+      "corp": "제노코",
+      "market": "코스닥",
+      "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900488"
+    },
+    {
+      "code": "207940",
+      "corp": "삼성바이오로직스",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800427"
+    },
+    {
+      "code": "069460",
+      "corp": "대호에이엘",
+      "market": "코스피",
+      "title": "합병등종료보고서(자산양수도)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000394"
+    },
+    {
+      "code": "317770",
+      "corp": "엑스페릭스",
+      "market": "코스닥",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900435"
+    },
+    {
+      "code": "166090",
+      "corp": "하나머티리얼즈",
+      "market": "코스닥",
+      "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900413"
+    },
+    {
+      "code": "196170",
+      "corp": "알테오젠",
+      "market": "코스닥",
+      "title": "[기재정정]주요사항보고서(회사합병결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000356"
+    },
+    {
+      "code": "011560",
+      "corp": "세보엠이씨",
+      "market": "코스닥",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900424"
+    },
+    {
+      "code": "196170",
+      "corp": "알테오젠",
+      "market": "코스닥",
+      "title": "[기재정정]증권신고서(합병)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000385"
+    },
+    {
+      "code": "002990",
+      "corp": "금호건설",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800437"
+    },
+    {
+      "code": "083660",
+      "corp": "CSA 코스믹",
+      "market": "코스닥",
+      "title": "주권매매거래정지해제              (액면병합 주권 변경상장)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900434"
+    },
+    {
+      "code": "420770",
+      "corp": "기가비스",
+      "market": "코스닥",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900416"
+    },
+    {
+      "code": "456070",
+      "corp": "이엔셀",
+      "market": "코스닥",
+      "title": "[기재정정]투자판단관련주요경영사항(임상시험계획변경승인)              (샤르코마리투스(CharcotMarieTooth disease, CMT) 1A형 환자를 대상으로 EN001의 유효성 및 안전성을 평가하기 위해 1b/2a상 임상시험계획 변경승인)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900420"
+    },
+    {
+      "code": "068790",
+      "corp": "DMS",
+      "market": "코스닥",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900409"
+    },
+    {
+      "code": "0007C0",
+      "corp": "아크릴",
+      "market": "코스닥",
+      "title": "단일판매ㆍ공급계약체결(자율공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900346"
+    },
+    {
+      "code": "340810",
+      "corp": "시선AI",
+      "market": "코스닥",
+      "title": "단일판매ㆍ공급계약체결(자율공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900361"
+    },
+    {
+      "code": "412540",
+      "corp": "제일엠앤에스",
+      "market": "코스닥",
+      "title": "회생절차종결신청",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900341"
+    },
+    {
+      "code": "053300",
+      "corp": "한국정보인증",
+      "market": "코스닥",
+      "title": "주요사항보고서(회사합병결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000279"
+    },
+    {
+      "code": "121890",
+      "corp": "에스디시스템",
+      "market": "코스닥",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900327"
+    },
+    {
+      "code": "215090",
+      "corp": "솔디펜스",
+      "market": "코스닥",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900312"
+    },
+    {
+      "code": "009460",
+      "corp": "한창제지",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800280"
+    },
+    {
+      "code": "282720",
+      "corp": "금양그린파워",
+      "market": "코스닥",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900286"
+    },
+    {
+      "code": "021320",
+      "corp": "KCC건설",
+      "market": "코스닥",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900284"
+    },
+    {
+      "code": "089970",
+      "corp": "브이엠",
+      "market": "코스닥",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900282"
+    },
+    {
+      "code": "003520",
+      "corp": "영진약품",
+      "market": "코스피",
+      "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800285"
+    },
+    {
+      "code": "375500",
+      "corp": "DL이앤씨",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800254"
+    },
+    {
+      "code": "105740",
+      "corp": "디케이락",
+      "market": "코스닥",
+      "title": "단일판매ㆍ공급계약해지(자율공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900242"
+    },
+    {
+      "code": "192410",
+      "corp": "오늘이엔엠",
+      "market": "코스닥",
+      "title": "주요사항보고서(무상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000206"
+    },
+    {
+      "code": "192410",
+      "corp": "오늘이엔엠",
+      "market": "코스닥",
+      "title": "주권매매거래정지              (무상증자)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900239"
+    },
+    {
+      "code": "340360",
+      "corp": "다보링크",
+      "market": "코스닥",
+      "title": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900221"
+    },
+    {
+      "code": "013360",
+      "corp": "일성건설",
+      "market": "코스피",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800212"
+    },
+    {
+      "code": "000210",
+      "corp": "DL",
+      "market": "코스피",
+      "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800190"
+    },
+    {
+      "code": "375500",
+      "corp": "DL이앤씨",
+      "market": "코스피",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800183"
+    },
+    {
+      "code": "011560",
+      "corp": "세보엠이씨",
+      "market": "코스닥",
+      "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900180"
+    },
+    {
+      "code": "109070",
+      "corp": "주성코퍼레이션",
+      "market": "코스피",
+      "title": "합병등종료보고서(합병)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000149"
+    },
+    {
+      "code": "109070",
+      "corp": "주성코퍼레이션",
+      "market": "코스피",
+      "title": "합병등종료보고서(합병)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000146"
+    },
+    {
+      "code": "025620",
+      "corp": "차AI헬스케어",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800117"
+    },
+    {
+      "code": "480370",
+      "corp": "씨케이솔루션",
+      "market": "코스피",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800128"
+    },
+    {
+      "code": "003160",
+      "corp": "디아이",
+      "market": "코스피",
+      "title": "단일판매ㆍ공급계약체결(자율공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800116"
+    },
+    {
+      "code": "036530",
+      "corp": "SNT홀딩스",
+      "market": "코스피",
+      "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800041"
+    },
+    {
+      "code": "100840",
+      "corp": "SNT에너지",
+      "market": "코스피",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800037"
+    },
+    {
+      "code": "064350",
+      "corp": "현대로템",
+      "market": "코스피",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800027"
+    }
+  ],
+  "flowTops": {
+    "kospi": {
+      "foreign": {
+        "buy": [
+          {
+            "code": "000660",
+            "name": "SK하이닉스",
+            "net": 466128906500
+          },
+          {
+            "code": "005930",
+            "name": "삼성전자",
+            "net": 118212258050
+          },
+          {
+            "code": "068270",
+            "name": "셀트리온",
+            "net": 42447169250
+          },
+          {
+            "code": "006400",
+            "name": "삼성SDI",
+            "net": 23046679500
+          },
+          {
+            "code": "006260",
+            "name": "LS",
+            "net": 17916123750
+          },
+          {
+            "code": "353200",
+            "name": "대덕전자",
+            "net": 12847089450
+          },
+          {
+            "code": "003490",
+            "name": "대한항공",
+            "net": 12324408725
+          },
+          {
+            "code": "003670",
+            "name": "포스코퓨처엠",
+            "net": 11368762150
+          },
+          {
+            "code": "010060",
+            "name": "OCI홀딩스",
+            "net": 10762799250
+          },
+          {
+            "code": "010140",
+            "name": "삼성중공업",
+            "net": 10227028615
+          }
+        ],
+        "sell": [
+          {
+            "code": "005935",
+            "name": "삼성전자우",
+            "net": -100870965150
+          },
+          {
+            "code": "009150",
+            "name": "삼성전기",
+            "net": -43830569000
+          },
+          {
+            "code": "066570",
+            "name": "LG전자",
+            "net": -26275582250
+          },
+          {
+            "code": "039490",
+            "name": "키움증권",
+            "net": -25705202500
+          },
+          {
+            "code": "011070",
+            "name": "LG이노텍",
+            "net": -17342831500
+          },
+          {
+            "code": "064400",
+            "name": "LG씨엔에스",
+            "net": -17219897950
+          },
+          {
+            "code": "402340",
+            "name": "SK스퀘어",
+            "net": -15662782000
+          },
+          {
+            "code": "028260",
+            "name": "삼성물산",
+            "net": -15249334000
+          },
+          {
+            "code": "071050",
+            "name": "한국금융지주",
+            "net": -8967288300
+          },
+          {
+            "code": "307950",
+            "name": "현대오토에버",
+            "net": -7986851500
+          }
+        ]
+      },
+      "institution": {
+        "buy": [
+          {
+            "code": "000660",
+            "name": "SK하이닉스",
+            "net": 691177079500
+          },
+          {
+            "code": "005930",
+            "name": "삼성전자",
+            "net": 590427819450
+          },
+          {
+            "code": "009150",
+            "name": "삼성전기",
+            "net": 118696426000
+          },
+          {
+            "code": "079550",
+            "name": "LIG디펜스앤에어로스페이스",
+            "net": 84156009000
+          },
+          {
+            "code": "068270",
+            "name": "셀트리온",
+            "net": 55719656750
+          },
+          {
+            "code": "005935",
+            "name": "삼성전자우",
+            "net": 41233747550
+          },
+          {
+            "code": "028260",
+            "name": "삼성물산",
+            "net": 24659108750
+          },
+          {
+            "code": "005380",
+            "name": "현대차",
+            "net": 21974149000
+          },
+          {
+            "code": "064400",
+            "name": "LG씨엔에스",
+            "net": 20696140850
+          },
+          {
+            "code": "207940",
+            "name": "삼성바이오로직스",
+            "net": 19814147500
+          }
+        ],
+        "sell": [
+          {
+            "code": "006400",
+            "name": "삼성SDI",
+            "net": -26462527000
+          },
+          {
+            "code": "042700",
+            "name": "한미반도체",
+            "net": -13179790200
+          },
+          {
+            "code": "028050",
+            "name": "삼성E&A",
+            "net": -11669266150
+          },
+          {
+            "code": "010140",
+            "name": "삼성중공업",
+            "net": -10907270660
+          },
+          {
+            "code": "003490",
+            "name": "대한항공",
+            "net": -8929566075
+          },
+          {
+            "code": "353200",
+            "name": "대덕전자",
+            "net": -8422879550
+          },
+          {
+            "code": "003670",
+            "name": "포스코퓨처엠",
+            "net": -6773592300
+          },
+          {
+            "code": "042660",
+            "name": "한화오션",
+            "net": -6279889875
+          },
+          {
+            "code": "086280",
+            "name": "현대글로비스",
+            "net": -5160576500
+          },
+          {
+            "code": "088980",
+            "name": "맥쿼리인프라",
+            "net": -4895605925
+          }
+        ]
+      }
+    },
+    "kosdaq": {
+      "foreign": {
+        "buy": [
+          {
+            "code": "053800",
+            "name": "안랩",
+            "net": 26900898750
+          },
+          {
+            "code": "108490",
+            "name": "로보티즈",
+            "net": 15383426500
+          },
+          {
+            "code": "036930",
+            "name": "주성엔지니어링",
+            "net": 10053393650
+          },
+          {
+            "code": "196170",
+            "name": "알테오젠",
+            "net": 9786980000
+          },
+          {
+            "code": "328130",
+            "name": "루닛",
+            "net": 9682281140
+          },
+          {
+            "code": "010170",
+            "name": "대한광통신",
+            "net": 8422313455
+          },
+          {
+            "code": "277810",
+            "name": "레인보우로보틱스",
+            "net": 5856134500
+          },
+          {
+            "code": "222800",
+            "name": "심텍",
+            "net": 5661837800
+          },
+          {
+            "code": "121600",
+            "name": "나노신소재",
+            "net": 5490279000
+          },
+          {
+            "code": "0158J0",
+            "name": "제논",
+            "net": 5225107925
+          }
+        ],
+        "sell": [
+          {
+            "code": "489460",
+            "name": "바이오비쥬",
+            "net": -9188072435
+          },
+          {
+            "code": "140410",
+            "name": "메지온",
+            "net": -8211883050
+          },
+          {
+            "code": "042510",
+            "name": "라온시큐어",
+            "net": -4767744650
+          },
+          {
+            "code": "136540",
+            "name": "윈스테크넷",
+            "net": -4412164600
+          },
+          {
+            "code": "060720",
+            "name": "KH바텍",
+            "net": -4096965225
+          },
+          {
+            "code": "052710",
+            "name": "아모텍",
+            "net": -3836052750
+          },
+          {
+            "code": "340450",
+            "name": "지씨지놈",
+            "net": -3648259620
+          },
+          {
+            "code": "027360",
+            "name": "아주IB투자",
+            "net": -3201592248
+          },
+          {
+            "code": "310210",
+            "name": "보로노이",
+            "net": -3170768000
+          },
+          {
+            "code": "059090",
+            "name": "미코",
+            "net": -2842655475
+          }
+        ]
+      },
+      "institution": {
+        "buy": [
+          {
+            "code": "053800",
+            "name": "안랩",
+            "net": 46870555750
+          },
+          {
+            "code": "252990",
+            "name": "샘씨엔에스",
+            "net": 22850228855
+          },
+          {
+            "code": "310210",
+            "name": "보로노이",
+            "net": 16876675750
+          },
+          {
+            "code": "218410",
+            "name": "RFHIC",
+            "net": 14788542200
+          },
+          {
+            "code": "108490",
+            "name": "로보티즈",
+            "net": 14130760250
+          },
+          {
+            "code": "121600",
+            "name": "나노신소재",
+            "net": 10198008700
+          },
+          {
+            "code": "468530",
+            "name": "프로티나",
+            "net": 9286270550
+          },
+          {
+            "code": "263860",
+            "name": "지니언스",
+            "net": 7692886750
+          },
+          {
+            "code": "226950",
+            "name": "올릭스",
+            "net": 7060299950
+          },
+          {
+            "code": "277810",
+            "name": "레인보우로보틱스",
+            "net": 6962165500
+          }
+        ],
+        "sell": [
+          {
+            "code": "0091L0",
+            "name": "엔키화이트햇",
+            "net": -15692588950
+          },
+          {
+            "code": "131290",
+            "name": "티에스이",
+            "net": -4736327950
+          },
+          {
+            "code": "222800",
+            "name": "심텍",
+            "net": -4263204450
+          },
+          {
+            "code": "356680",
+            "name": "엑스게이트",
+            "net": -3882021575
+          },
+          {
+            "code": "471800",
+            "name": "에이엘로봇",
+            "net": -3473175625
+          },
+          {
+            "code": "053300",
+            "name": "한국정보인증",
+            "net": -3440571490
+          },
+          {
+            "code": "347850",
+            "name": "디앤디파마텍",
+            "net": -3237979750
+          },
+          {
+            "code": "098460",
+            "name": "고영",
+            "net": -3135784100
+          },
+          {
+            "code": "052400",
+            "name": "코나아이",
+            "net": -2410165750
+          },
+          {
+            "code": "456010",
+            "name": "아이씨티케이",
+            "net": -2366790550
+          }
+        ]
+      }
+    }
+  }
+}
