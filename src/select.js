@@ -157,21 +157,18 @@ export function scoreIssue(it) {
   if (c.has(CATEGORY.NEW_HIGH) || c.has(CATEGORY.NEW_LOW)) score += 5;
   if (it.valueRank) score += Math.max(0, 11 - it.valueRank / 2); // 1위 → 10.5
   if (c.has(CATEGORY.FLOW)) score += 4;
-  score += Math.min(it.disclosures.reduce((a, d) => a + d.weight, 0), 20);
+  score += Math.min(it.disclosures.reduce((a, d) => a + d.weight, 0), 15); // one heavy filing, not a pile
   return +score.toFixed(1);
 }
 
 /**
- * Final list: everything at the price limit or with a heavy disclosure is always kept,
- * the rest fill up to maxIssues by score.
+ * Final list, never more than `max`: stocks at the price limit go first (by score),
+ * then everything else — disclosure stocks included — competes on score.
  */
 export function pickTop(issues, max = CONFIG.maxIssues) {
-  const must = (it) =>
-    it.categories.includes(CATEGORY.LIMIT_UP) ||
-    it.categories.includes(CATEGORY.LIMIT_DOWN) ||
-    it.disclosures.some((d) => d.weight >= 15);
+  const atLimit = (it) =>
+    it.categories.includes(CATEGORY.LIMIT_UP) || it.categories.includes(CATEGORY.LIMIT_DOWN);
   const sorted = [...issues].sort((a, b) => b.score - a.score);
-  const required = sorted.filter(must);
-  const rest = sorted.filter((it) => !must(it)).slice(0, Math.max(0, max - required.length));
-  return [...required, ...rest].sort((a, b) => b.score - a.score);
+  const picked = [...sorted.filter(atLimit), ...sorted.filter((it) => !atLimit(it))].slice(0, max);
+  return picked.sort((a, b) => b.score - a.score);
 }
