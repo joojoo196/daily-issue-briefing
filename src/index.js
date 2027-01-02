@@ -1,5 +1,7 @@
 // Daily issue-stock batch.
-//   node src/index.js                 → today (KST)
+//   node src/index.js                 → catch up: every trading day since the newest
+//                                       one in data/index.json, up to the latest closed
+//                                       session (today after 15:40 KST, else yesterday)
 //   node src/index.js --date 20261224 → a specific trading day
 //   node src/index.js --lookback 250  → longer history (enables "52주 신고가")
 import path from 'node:path';
@@ -10,7 +12,7 @@ import { fetchDisclosures } from './dart.js';
 import { buildSummary } from './brief.js';
 import { collectThemes } from './themes.js';
 import { selectIssues, pickTop, CATEGORY } from './select.js';
-import { todayKST, nowKSTIso, dashed, readJson, writeJson, log } from './util.js';
+import { todayKST, nowKSTIso, dashed, readJson, writeJson, log, shiftDate } from './util.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -25,17 +27,56 @@ function parseArgs(argv) {
   return args;
 }
 
+const MAX_CATCH_UP_DAYS = 14;
+
+/** Latest day whose session has closed: today after 15:40 KST, otherwise yesterday. */
+function latestClosedDay() {
+  const kst = new Date(Date.now() + 9 * 3600 * 1000);
+  const minutes = kst.getUTCHours() * 60 + kst.getUTCMinutes();
+  return minutes >= 15 * 60 + 40 ? todayKST() : shiftDate(todayKST(), -1);
+}
+
+/**
+ * Days to run without --date. GitHub's scheduler can start a run many hours
+ * late, so instead of trusting the clock we fill every day after the newest one
+ * already published, and always redo the latest closed day (late disclosures).
+ */
+async function daysToRun(out) {
+  const end = latestClosedDay();
+  const idx = (await readJson(path.join(out, 'index.json'))) ?? { dates: [] };
+  const newest = idx.dates[0]?.replace(/-/g, '');
+  let start = newest && newest < end ? shiftDate(newest, 1) : end;
+  const floor = shiftDate(end, -(MAX_CATCH_UP_DAYS - 1));
+  if (start < floor) start = floor;
+  const days = [];
+  for (let d = start; d <= end; d = shiftDate(d, 1)) {
+    const wd = new Date(Date.UTC(+d.slice(0, 4), +d.slice(4, 6) - 1, +d.slice(6, 8))).getUTCDay();
+    if (wd !== 0 && wd !== 6) days.push(d);
+  }
+  return days;
+}
+
 async function main() {
   const args = parseArgs(process.argv.slice(2));
-  const date = args.date ?? todayKST();
+  const days = args.date ? [args.date] : await daysToRun(args.out);
+  if (!days.length) return log('Nothing to do (weekend).');
+  log(`Days to run: ${days.map(dashed).join(', ')}`);
+  const failed = [];
+  for (const d of days) {
+    try {
+      await runDay(d, args);
+    } catch (e) {
+      // One bad day (KRX maintenance page, etc.) must not block the others.
+      log(`  FAILED ${dashed(d)}: ${e.message}`);
+      failed.push(d);
+    }
+  }
+  if (failed.length) throw new Error(`Failed: ${failed.map(dashed).join(', ')}`);
+}
+
+async function runDay(date, args) {
   const cacheDir = path.join(args.out, 'cache', 'krx');
   log(`Batch for ${dashed(date)} (lookback ${args.lookback} trading days)`);
-
-  if (!args.date) {
-    const kstHour = new Date(Date.now() + 9 * 3600 * 1000).getUTCHours();
-    const kstMin = new Date(Date.now() + 9 * 3600 * 1000).getUTCMinutes();
-    if (kstHour * 60 + kstMin < 15 * 60 + 40) log('  Warning: before 15:40 KST, today\'s data may be incomplete');
-  }
 
   // 1. Today's prices. No data → holiday: stop quietly.
   const today = {};

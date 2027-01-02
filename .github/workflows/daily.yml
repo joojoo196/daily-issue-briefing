@@ -2,13 +2,16 @@ name: daily-issue-batch
 
 on:
   schedule:
-    # Weekdays 16:30 and 20:30 KST (07:30 / 11:30 UTC). Holidays exit without writing.
+    # Weekdays 16:30 and 20:30 KST (07:30 / 11:30 UTC), plus 07:30 KST the next
+    # morning (22:30 UTC Sun-Thu) as a safety net. GitHub can start scheduled runs
+    # hours late; the batch catches up on any missed trading day, so timing is not critical.
     - cron: '30 7 * * 1-5'
     - cron: '30 11 * * 1-5'
+    - cron: '30 22 * * 0-4'
   workflow_dispatch:
     inputs:
       date:
-        description: 'Trading day (YYYYMMDD), empty = today'
+        description: 'Trading day (YYYYMMDD), empty = catch up on missed days'
         required: false
 
 permissions:
@@ -39,6 +42,7 @@ jobs:
         run: node src/index.js ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
 
       - name: Commit results
+        if: ${{ !cancelled() }}   # keep the days that did succeed
         run: |
           git config user.name "issue-batch"
           git config user.email "issue-batch@users.noreply.github.com"
